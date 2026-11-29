@@ -6,12 +6,16 @@
     <description>New versions of BenchBook for Windows.</description>
     <language>en</language>
     <item>
-      <title>BenchBook 1.4.0-beta.3</title>
-      <description>- Show BenchBook's version in Settings › About</description>
-      <pubDate>Thu, 26 Nov 2026 06:05:21 +00:00</pubDate>
-      <sparkle:version>1.4.0-beta.3</sparkle:version>
-      <sparkle:shortVersionString>1.4.0-beta.3</sparkle:shortVersionString>
-      <enclosure url="https://github.com/jvanlint/BenchBook-Windows/releases/download/v1.4.0-beta.3/BenchBook-1.4.0-beta.3-win-arm64.zip" sparkle:version="1.4.0-beta.3" sparkle:shortVersionString="1.4.0-beta.3" length="101919592" sparkle:os="windows-arm64" type="application/zip" sparkle:criticalUpdate="false" sparkle:signature="QDE7P4AKcYChAtgfs/Ynxne7eLZ3mUfK/SFWy+xd9rtekau//nHf+Mhcq59xgmknfFHOa6fk1cpyn5pNeaqsBw==" />
+      <title>BenchBook 1.4.0</title>
+      <description>- List every change since the last release in a release's notes, not just since the last beta
+- Show BenchBook's version in Settings › About
+- Keep update feeds byte for byte on the website, and say when a feed is missing
+- Use the Windows update key that matches the release secret
+- Check for updates and install them, as the Mac does</description>
+      <pubDate>Thu, 26 Nov 2026 06:20:09 +00:00</pubDate>
+      <sparkle:version>1.4.0</sparkle:version>
+      <sparkle:shortVersionString>1.4.0</sparkle:shortVersionString>
+      <enclosure url="https://github.com/jvanlint/BenchBook-Windows/releases/download/v1.4.0/BenchBook-1.4.0-win-arm64.zip" sparkle:version="1.4.0" sparkle:shortVersionString="1.4.0" length="101919430" sparkle:os="windows-arm64" type="application/zip" sparkle:criticalUpdate="false" sparkle:signature="LfCDl/igGmAucmDtYZkuBzpheAmtXWlrR8WbUNkMa9auJfe7duPycjQ1HI93gkQhoFwUlZGJTUIKXiPKhnXgDw==" />
     </item>
   </channel>
 </rss>

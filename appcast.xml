@@ -7,6 +7,26 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Updates for BenchBook for Mac.</description>
     <language>en</language>
     <item>
+      <title>Version 1.4.0</title>
+      <pubDate>Mon, 30 Nov 2026 04:49:06 +0000</pubDate>
+      <sparkle:version>77</sparkle:version>
+      <sparkle:shortVersionString>1.4.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <link>https://github.com/jvanlint/BenchBook/releases/tag/v1.4.0</link>
+      <description><![CDATA[
+<h3>What's new</h3>
+<ul>
+<li>Add the MIT licence</li>
+<li>Spec Windows update checks with NetSparkleUpdater</li>
+<li>Bring the README up to date for 1.3.0 and the Windows app</li>
+<li>Give aftermarket parts a material as well as a type (<a href="https://github.com/jvanlint/BenchBook/issues/50">#50</a>)</li>
+<li>Move build photos to References, keeping notes, box notes and tags (<a href="https://github.com/jvanlint/BenchBook/issues/49">#49</a>)</li>
+</ul>
+<p><strong>Full Changelog</strong>: <a href="https://github.com/jvanlint/BenchBook/compare/v1.3.0...v1.4.0">https://github.com/jvanlint/BenchBook/compare/v1.3.0...v1.4.0</a></p>
+      ]]></description>
+      <enclosure url="https://github.com/jvanlint/BenchBook/releases/download/v1.4.0/BenchBook-1.4.0.zip" type="application/octet-stream" sparkle:edSignature="pe0T7VPbUESWFTKIZxthnSvX7uyRhf0KL26g3m7zTGYwPCz+5xQ94GAVwC8woOC0ELg6XIkX/0JcG5A2CHvOAg==" length="7940170"></enclosure>
+    </item>
+    <item>
       <title>Version 1.3.0</title>
       <pubDate>Mon, 23 Nov 2026 03:36:13 +0000</pubDate>
       <sparkle:version>71</sparkle:version>
@@ -72,6 +92,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: zLPlgRLGP6CfGmJYEipGjXnv3mCbQZk0ShSDTcuXQnKwX9qxbo2gO+iIsgtOunBqppvxpeCjNkXzdzazTSb1DA==
-length: 4357
+edSignature: 8rKgvTN40aipXy/COd3yrRjM2iGWi4ptF6qujU1K/lqzV7Tb7opfWeguKkv++6bFaFsO7kVFD5plQX5L5v3JBw==
+length: 5703
 -->

@@ -6,13 +6,12 @@
     <description>New versions of BenchBook for Windows.</description>
     <language>en</language>
     <item>
-      <title>BenchBook 1.4.1</title>
-      <description>- Move build photos to References, keeping their notes, tags and box notes
-- Remove the update feeds from a release once they're on the website</description>
-      <pubDate>Sun, 29 Nov 2026 03:33:06 +00:00</pubDate>
-      <sparkle:version>1.4.1</sparkle:version>
-      <sparkle:shortVersionString>1.4.1</sparkle:shortVersionString>
-      <enclosure url="https://github.com/jvanlint/BenchBook-Windows/releases/download/v1.4.1/BenchBook-1.4.1-win-x64.zip" sparkle:version="1.4.1" sparkle:shortVersionString="1.4.1" length="104680375" sparkle:os="windows-x64" type="application/zip" sparkle:criticalUpdate="false" sparkle:signature="ZOVsxS7c0kLBCeOdRB23LhGCSPnN05lwZkcyD43R3W8VYXU71gxXZBd825LrYZp1CLCDWK234KhDv4y7aAkqAA==" />
+      <title>BenchBook 1.5.0</title>
+      <description>- Give aftermarket parts a material as well as a type, so a part can be resin wheels</description>
+      <pubDate>Mon, 30 Nov 2026 07:48:11 +00:00</pubDate>
+      <sparkle:version>1.5.0</sparkle:version>
+      <sparkle:shortVersionString>1.5.0</sparkle:shortVersionString>
+      <enclosure url="https://github.com/jvanlint/BenchBook-Windows/releases/download/v1.5.0/BenchBook-1.5.0-win-x64.zip" sparkle:version="1.5.0" sparkle:shortVersionString="1.5.0" length="104681569" sparkle:os="windows-x64" type="application/zip" sparkle:criticalUpdate="false" sparkle:signature="Cc2Ktm48NB4/3+4Lo22YOEakOVSpJBEM5a29WC345AqxreqmzCSfNQ77KyvZE7NB5gEwXSIdER5nNQh42ONJAw==" />
     </item>
   </channel>
 </rss>

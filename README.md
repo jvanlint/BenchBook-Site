@@ -5,8 +5,14 @@ A one-page showcase for BenchBook. Plain HTML and CSS: no framework, no build st
 ```
 index.html      the page
 styles.css      layout, colours (from the app icon), light and dark mode
-assets/         app icon, favicon, screens/ (app screenshots) and videos/ (tutorial thumbnails)
+assets/         app icon, favicon, screens/ (app screenshots), videos/ (tutorial thumbnails)
+                and paints/ (paint lists and their manifest, read by the app)
+tools/          paint-lists.py, which checks the paint lists and rebuilds paint-lists.json
 ```
+
+## Paint lists
+
+BenchBook offers the lists in `assets/paints/` when a library is new and from Paints › Add Paint Lists…, reading `paint-lists.json` to know what's there. Each list is one brand, with exactly the columns `Brand,Range,Code,Name,Type,Standard,Colour`. After adding or changing a list, run `python3 tools/paint-lists.py`: it reports problems, or rewrites the manifest. Then update the list cards in `index.html`. The format is in the app's spec, behaviour.md › Paint lists.
 
 ## Preview
 

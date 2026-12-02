@@ -1,0 +1,217 @@
+{
+  "format": 1,
+  "lists": [
+    {
+      "file": "AK_AIR_AFV_paints.csv",
+      "brand": "AK Interactive",
+      "paints": 200,
+      "ranges": [
+        {
+          "name": "AFV",
+          "paints": 80,
+          "type": "Water-based acrylic",
+          "swatches": [
+            "#493B2A",
+            "#5B6B42",
+            "#5B5230",
+            "#555D26",
+            "#BEC69F",
+            "#273018",
+            "#878A86",
+            "#44472C"
+          ]
+        },
+        {
+          "name": "AIR",
+          "paints": 120,
+          "type": "Water-based acrylic",
+          "swatches": [
+            "#7A8C7C",
+            "#7E7B6A",
+            "#889D98",
+            "#A57E39",
+            "#47533F",
+            "#80825B",
+            "#909388",
+            "#685247"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "AK_Real_Color_paints.csv",
+      "brand": "AK Interactive",
+      "paints": 133,
+      "ranges": [
+        {
+          "name": "Real Color",
+          "paints": 133,
+          "type": "Lacquer",
+          "swatches": [
+            "#6BC1B6",
+            "#E5E7DA",
+            "#87A4A2",
+            "#C4C2B5",
+            "#80826D",
+            "#505244",
+            "#BCC0B1",
+            "#4E5F66"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "Mr_Hobby_paints.csv",
+      "brand": "Mr. Hobby",
+      "paints": 382,
+      "ranges": [
+        {
+          "name": "Mr. Color",
+          "paints": 219,
+          "type": "Lacquer",
+          "swatches": [
+            "#FFFFFF",
+            "#60333A",
+            "#007A71",
+            "#A9B7AE",
+            "#546347",
+            "#698890",
+            "#809494",
+            "#030004"
+          ]
+        },
+        {
+          "name": "Aqueous Hobby Color",
+          "paints": 163,
+          "type": "Alcohol-compatible acrylic",
+          "swatches": [
+            "#FFFFFF",
+            "#F5F4EF",
+            "#98D4C0",
+            "#63858E",
+            "#6D5E3B",
+            "#EE1D23",
+            "#FEDA7A",
+            "#B3C7BF"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "Tamiya_paints.csv",
+      "brand": "Tamiya",
+      "paints": 286,
+      "ranges": [
+        {
+          "name": "Acrylic XF",
+          "paints": 51,
+          "type": "Alcohol-compatible acrylic",
+          "swatches": [
+            "#333333",
+            "#FF0000",
+            "#324A1F",
+            "#ADB7C0",
+            "#7A8BA9",
+            "#29330E",
+            "#B8B36A",
+            "#3E474A"
+          ]
+        },
+        {
+          "name": "Lacquer LP",
+          "paints": 70,
+          "type": "Lacquer",
+          "swatches": [
+            "#020000",
+            "#FFFFFF",
+            "#822100",
+            "#325C5B",
+            "#DDDCD7",
+            "#FFFFFF",
+            "#F18D01",
+            "#6A4A31"
+          ]
+        },
+        {
+          "name": "Spray TS",
+          "paints": 100,
+          "type": "Lacquer",
+          "swatches": [
+            "#66370A",
+            "#FFFFFF",
+            "#FA9AB9",
+            "#6A2990",
+            "#FF0000",
+            "#33601A",
+            "#FF7300",
+            "#E50014"
+          ]
+        },
+        {
+          "name": "Aircraft Spray AS",
+          "paints": 32,
+          "type": "Lacquer",
+          "swatches": [
+            "#113915",
+            "#99C2B5",
+            "#2E4814",
+            "#163126",
+            "#184316",
+            "#002C12",
+            "#6C898E",
+            "#B8C3A7"
+          ]
+        },
+        {
+          "name": "Acrylic X",
+          "paints": 33,
+          "type": "Alcohol-compatible acrylic",
+          "swatches": [
+            "#000000",
+            "#0159AA",
+            "#E91C21",
+            "#58575C",
+            "#016181",
+            "#554E91",
+            "#B7BBBE",
+            "#FFE001"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "Vallejo_Metallic_paints.csv",
+      "brand": "Vallejo",
+      "paints": 18,
+      "ranges": [
+        {
+          "name": "Metallic",
+          "paints": 18,
+          "type": "Water-based acrylic",
+          "swatches": [
+            "#8A8B8F",
+            "#979699",
+            "#989DA3",
+            "#525252",
+            "#969698",
+            "#A09FA4",
+            "#4D4845",
+            "#76777B"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "Vallejo_Model_Air_paints.csv",
+      "brand": "Vallejo",
+      "paints": 248,
+      "ranges": [
+        {
+          "name": "Model Air",
+          "paints": 248,
+          "type": "Water-based acrylic"
+        }
+      ]
+    }
+  ]
+}

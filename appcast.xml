@@ -7,6 +7,24 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Updates for BenchBook for Mac.</description>
     <language>en</language>
     <item>
+      <title>Version 1.5.0</title>
+      <pubDate>Thu, 03 Dec 2026 00:38:41 +0000</pubDate>
+      <sparkle:version>81</sparkle:version>
+      <sparkle:shortVersionString>1.5.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <link>https://github.com/jvanlint/BenchBook/releases/tag/v1.5.0</link>
+      <description><![CDATA[
+<h3>What's new</h3>
+<ul>
+<li>Welcome new users, offer starting points and show tips once each (<a href="https://github.com/jvanlint/BenchBook/issues/51">#51</a>)</li>
+<li>Delete the library from Settings, backing it up first if wanted (<a href="https://github.com/jvanlint/BenchBook/issues/52">#52</a>)</li>
+<li>Offer paint lists and Scalemates import when welcoming a new library (<a href="https://github.com/jvanlint/BenchBook/issues/53">#53</a>)</li>
+</ul>
+<p><strong>Full Changelog</strong>: <a href="https://github.com/jvanlint/BenchBook/compare/v1.4.0...v1.5.0">https://github.com/jvanlint/BenchBook/compare/v1.4.0...v1.5.0</a></p>
+      ]]></description>
+      <enclosure url="https://github.com/jvanlint/BenchBook/releases/download/v1.5.0/BenchBook-1.5.0.zip" type="application/octet-stream" sparkle:edSignature="1UHQTnk9OfwGd/M6GaWaX4g2x0VXQgDbfcWgfw3zgrW9XJOQw5M7xAbxqENZ/ougLC7gtQnJj0d9f9jcymBlAg==" length="8201051"></enclosure>
+    </item>
+    <item>
       <title>Version 1.4.0</title>
       <pubDate>Mon, 30 Nov 2026 04:49:06 +0000</pubDate>
       <sparkle:version>77</sparkle:version>
@@ -92,6 +110,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 8rKgvTN40aipXy/COd3yrRjM2iGWi4ptF6qujU1K/lqzV7Tb7opfWeguKkv++6bFaFsO7kVFD5plQX5L5v3JBw==
-length: 5703
+edSignature: YrFk2Z1bsiIzDuuHxyv8qNe7yQvJJtrz/Z8/rRtShXvtwhAH1SJRh/Yea7gQ55XPcWP5who+9N3tsMf7A9GKCQ==
+length: 7050
 -->

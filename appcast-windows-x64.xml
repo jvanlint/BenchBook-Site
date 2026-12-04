@@ -6,12 +6,15 @@
     <description>New versions of BenchBook for Windows.</description>
     <language>en</language>
     <item>
-      <title>BenchBook 1.5.0</title>
-      <description>- Give aftermarket parts a material as well as a type, so a part can be resin wheels</description>
-      <pubDate>Mon, 30 Nov 2026 07:48:11 +00:00</pubDate>
-      <sparkle:version>1.5.0</sparkle:version>
-      <sparkle:shortVersionString>1.5.0</sparkle:shortVersionString>
-      <enclosure url="https://github.com/jvanlint/BenchBook-Windows/releases/download/v1.5.0/BenchBook-1.5.0-win-x64.zip" sparkle:version="1.5.0" sparkle:shortVersionString="1.5.0" length="104681569" sparkle:os="windows-x64" type="application/zip" sparkle:criticalUpdate="false" sparkle:signature="Cc2Ktm48NB4/3+4Lo22YOEakOVSpJBEM5a29WC345AqxreqmzCSfNQ77KyvZE7NB5gEwXSIdER5nNQh42ONJAw==" />
+      <title>BenchBook 1.6.0</title>
+      <description>- Delete the library from Settings, backing it up first if wanted
+- Offer BenchBook's paint lists, on the Paints screen and when welcoming a new library
+- Welcome new users, offer starting points and show tips once each
+- Store Cockpit and interior parts as the Mac does, and show Material in its own column</description>
+      <pubDate>Fri, 04 Dec 2026 00:46:27 +00:00</pubDate>
+      <sparkle:version>1.6.0</sparkle:version>
+      <sparkle:shortVersionString>1.6.0</sparkle:shortVersionString>
+      <enclosure url="https://github.com/jvanlint/BenchBook-Windows/releases/download/v1.6.0/BenchBook-1.6.0-win-x64.zip" sparkle:version="1.6.0" sparkle:shortVersionString="1.6.0" length="104710582" sparkle:os="windows-x64" type="application/zip" sparkle:criticalUpdate="false" sparkle:signature="8UV1ESgBnm8mzIaefkKFU6dUl35SBEtHEkYtYovZ7Ac3qinq9q8jCtF+UCw7LGlVSgNFG4LIU0ngzcqPwybUCQ==" />
     </item>
   </channel>
 </rss>

@@ -7,6 +7,27 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Updates for BenchBook for Mac.</description>
     <language>en</language>
     <item>
+      <title>Version 1.6.0</title>
+      <pubDate>Mon, 14 Dec 2026 03:21:03 +0000</pubDate>
+      <sparkle:version>123</sparkle:version>
+      <sparkle:shortVersionString>1.6.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <link>https://github.com/jvanlint/BenchBook/releases/tag/v1.6.0</link>
+      <description><![CDATA[
+<h3>What's new</h3>
+<ul>
+<li><strong>In your language.</strong> BenchBook, its Share menu and its Safari extension are now in French, German, Italian, Spanish, Japanese and Simplified Chinese, following the language you choose in System Settings. (<a href="https://github.com/jvanlint/BenchBook/issues/82">#82</a>, <a href="https://github.com/jvanlint/BenchBook/issues/86">#86</a>, <a href="https://github.com/jvanlint/BenchBook/issues/88">#88</a>)</li>
+<li><strong>Competition entry sheets.</strong> Make an entry sheet PDF for a project. (<a href="https://github.com/jvanlint/BenchBook/issues/56">#56</a>)</li>
+<li><strong>Take Photo with iPhone</strong> for build photos and kit pictures. (<a href="https://github.com/jvanlint/BenchBook/issues/57">#57</a>)</li>
+<li>Search is quicker in large libraries and keeps the window responsive. (<a href="https://github.com/jvanlint/BenchBook/issues/74">#74</a>, <a href="https://github.com/jvanlint/BenchBook/issues/87">#87</a>)</li>
+<li>Counts in the sidebar and Build Photos show in grey pills.</li>
+<li>Under the hood: Swift 6, code shared with a future iPhone and iPad app, privacy manifests, logging and many more tests.</li>
+</ul>
+<p><strong>Full Changelog</strong>: <a href="https://github.com/jvanlint/BenchBook/compare/v1.5.0...v1.6.0">https://github.com/jvanlint/BenchBook/compare/v1.5.0...v1.6.0</a></p>
+      ]]></description>
+      <enclosure url="https://github.com/jvanlint/BenchBook/releases/download/v1.6.0/BenchBook-1.6.0.zip" type="application/octet-stream" sparkle:edSignature="hGqkq7+BcK8AiaIZOZDptAZjQpicsx0Z9JR7ALnMJZ1zl7bAc/nqpBQC01g7ph1rcKsi7SZ99KshYuFXReBIAQ==" length="11304768"></enclosure>
+    </item>
+    <item>
       <title>Version 1.5.0</title>
       <pubDate>Thu, 03 Dec 2026 00:38:41 +0000</pubDate>
       <sparkle:version>81</sparkle:version>
@@ -110,6 +131,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: YrFk2Z1bsiIzDuuHxyv8qNe7yQvJJtrz/Z8/rRtShXvtwhAH1SJRh/Yea7gQ55XPcWP5who+9N3tsMf7A9GKCQ==
-length: 7050
+edSignature: SM5sPRkAsEqLGMcFp4vFPoZ+65hRwXiHFipRl5Jv9Jc3rRDEAKf7kU/rRbDlCFrhDHCsYujlEPIhfe9HPQLiAg==
+length: 9121
 -->

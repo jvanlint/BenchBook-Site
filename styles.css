@@ -667,6 +667,11 @@ mark { background: color-mix(in srgb, var(--tab-yellow) 55%, transparent); color
 .mac-grid div { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px; }
 .mac-grid b { display: block; font-size: 16px; }
 .mac-grid span { display: block; margin-top: 6px; font-size: 15px; color: var(--ink-soft); }
+.languages { margin-top: 16px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px; }
+.languages b { display: block; font-size: 16px; }
+.languages span { display: block; margin: 6px auto 0; max-width: 600px; font-size: 15px; color: var(--ink-soft); }
+.languages ul { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin: 14px 0 0; padding: 0; list-style: none; }
+.languages li { padding: 4px 12px; border: 1px solid var(--line); border-radius: 999px; font-size: 15px; }
 
 /* Download */
 

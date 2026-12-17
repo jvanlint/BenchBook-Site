@@ -7,6 +7,26 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Updates for BenchBook for Mac.</description>
     <language>en</language>
     <item>
+      <title>Version 1.7.0</title>
+      <pubDate>Thu, 17 Dec 2026 03:24:54 +0000</pubDate>
+      <sparkle:version>132</sparkle:version>
+      <sparkle:shortVersionString>1.7.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <link>https://github.com/jvanlint/BenchBook/releases/tag/v1.7.0</link>
+      <description><![CDATA[
+<h3>What's new</h3>
+<ul>
+<li><strong>Send Feedback.</strong> Help › Send Feedback… starts an email to us with your BenchBook and macOS versions filled in, so you can report a problem or suggest an idea without a GitHub account.</li>
+<li><strong>Tidier notes.</strong> Notes in the kit, aftermarket and reference editors and the Share menu now have their own section and read from the left, instead of sitting right-aligned beside their label. Build photo notes in the image viewer's Info show under their label. (<a href="https://github.com/jvanlint/BenchBook/issues/94">#94</a>)</li>
+<li><strong>Easier to install.</strong> BenchBook now downloads as a disk image: open it and drag BenchBook to Applications.</li>
+<li>Typing in progress is kept when a save fails and is rolled back. (<a href="https://github.com/jvanlint/BenchBook/issues/90">#90</a>)</li>
+<li>Under the hood: entry sheets are edited through one service, library saves have a single observer, and more tests cover saves and searches that arrive while search is rebuilding. (<a href="https://github.com/jvanlint/BenchBook/issues/89">#89</a>, <a href="https://github.com/jvanlint/BenchBook/issues/91">#91</a>, <a href="https://github.com/jvanlint/BenchBook/issues/92">#92</a>)</li>
+</ul>
+<p><strong>Full Changelog</strong>: <a href="https://github.com/jvanlint/BenchBook/compare/v1.6.0...v1.7.0">https://github.com/jvanlint/BenchBook/compare/v1.6.0...v1.7.0</a></p>
+      ]]></description>
+      <enclosure url="https://github.com/jvanlint/BenchBook/releases/download/v1.7.0/BenchBook-1.7.0.zip" type="application/octet-stream" sparkle:edSignature="AANis67YDFd7ZsUJjD/v+mnmnbgBqAf6LVnQuyvhlwiE0dfDISdLaEjpQNfwQrkB5oKPjASxQN/ujkc5C+lXCA==" length="11344631"></enclosure>
+    </item>
+    <item>
       <title>Version 1.6.0</title>
       <pubDate>Mon, 14 Dec 2026 03:21:03 +0000</pubDate>
       <sparkle:version>123</sparkle:version>
@@ -131,6 +151,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: SM5sPRkAsEqLGMcFp4vFPoZ+65hRwXiHFipRl5Jv9Jc3rRDEAKf7kU/rRbDlCFrhDHCsYujlEPIhfe9HPQLiAg==
-length: 9121
+edSignature: +V9PwdqUU9ZQNk3nTIOiO3rgHWaSOwiymEP2LD4PsuEOb9BJN8L+llE5DEwzBqa1dvBXjIRAxHGU4Bb7T2HEDA==
+length: 11267
 -->

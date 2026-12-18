@@ -6,15 +6,12 @@
     <description>New versions of BenchBook for Windows.</description>
     <language>en</language>
     <item>
-      <title>BenchBook 1.7.1</title>
-      <description>- Show entry sheets and feedback in the welcome, and tidy About
-- Offer a YouTube description's chapters as moments
-- Add, edit and delete a video's moments
-- Add a moment to a saved video from a timestamped link</description>
-      <pubDate>Fri, 18 Dec 2026 12:09:31 +00:00</pubDate>
-      <sparkle:version>1.7.1</sparkle:version>
-      <sparkle:shortVersionString>1.7.1</sparkle:shortVersionString>
-      <enclosure url="https://github.com/jvanlint/BenchBook-Windows/releases/download/v1.7.1/BenchBook-1.7.1-win-arm64.zip" sparkle:version="1.7.1" sparkle:shortVersionString="1.7.1" length="102015044" sparkle:os="windows-arm64" type="application/zip" sparkle:criticalUpdate="false" sparkle:signature="cnXa4pCOwPjA8aiV0HZGa8wiyQQbzDA+Zo8Kzt816cWGrZk4XCKdi3qJHMgMXYNWqBCYulGk4MUgn9JPvpb5Cg==" />
+      <title>BenchBook 1.7.2</title>
+      <description>- Show how many moments a video has on its tile</description>
+      <pubDate>Fri, 18 Dec 2026 12:20:23 +00:00</pubDate>
+      <sparkle:version>1.7.2</sparkle:version>
+      <sparkle:shortVersionString>1.7.2</sparkle:shortVersionString>
+      <enclosure url="https://github.com/jvanlint/BenchBook-Windows/releases/download/v1.7.2/BenchBook-1.7.2-win-arm64.zip" sparkle:version="1.7.2" sparkle:shortVersionString="1.7.2" length="102015084" sparkle:os="windows-arm64" type="application/zip" sparkle:criticalUpdate="false" sparkle:signature="KKtUFmsK6Q7cw2CnkM7cf1xp1uITf+ga110QC95Mrh5GWkb1DrN+/tSrn+YCrVauRb+H21w5BqZQeXsV7DiwCw==" />
     </item>
   </channel>
 </rss>

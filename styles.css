@@ -102,7 +102,7 @@ a:focus-visible, .button:focus-visible { outline: 2px solid var(--accent); outli
 .brand img { width: 28px; height: 28px; }
 
 .nav-links { display: flex; gap: 22px; margin-left: auto; font-size: 15px; }
-.nav-links a { color: var(--ink-soft); }
+.nav-links a { color: var(--ink-soft); white-space: nowrap; }
 .nav-links a:hover { color: var(--ink); text-decoration: none; }
 
 .button {
@@ -482,7 +482,7 @@ footer a { color: var(--ink-soft); }
 }
 
 /* The links stop fitting beside the brand and button below this width. */
-@media (max-width: 840px) {
+@media (max-width: 1000px) {
   .nav-links { display: none; }
   .nav .button { margin-left: auto; }
 }
@@ -500,3 +500,169 @@ footer a { color: var(--ink-soft); }
   .sheet-front { left: 6%; top: 4%; }
   .sheet-back { right: 4%; top: auto; bottom: 4%; }
 }
+
+/* Tutorial page (tutorial.html): four stages, each a heading beside its
+   step cards. The stage track at the top links to them. */
+
+.nav-links a[aria-current="page"] { color: var(--ink); font-weight: 500; }
+
+.tut-hero { padding: 88px 0 72px; }
+.tut-hero h1 { margin-top: 12px; max-width: 760px; font-size: clamp(36px, 5vw, 52px); }
+.tut-hero .eyebrow { margin-top: 0; font-size: 14px; }
+.tut-hero .lede { margin-top: 20px; max-width: 640px; font-size: 18px; line-height: 1.55; color: var(--ink-soft); }
+
+.stage-track {
+  list-style: none;
+  margin: 56px 0 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+}
+.stage-track a {
+  display: grid;
+  gap: 8px;
+  padding-right: 24px;
+  color: var(--ink-soft);
+  font-size: 15px;
+  line-height: 1.45;
+}
+.stage-track a:hover { text-decoration: none; }
+.stage-track a:hover b { color: var(--kraft-deep); }
+.stage-track b { margin-top: 4px; font-size: 22px; font-weight: 600; color: var(--ink); transition: color 0.15s ease-out; }
+.stage-track small { font-size: 13px; color: color-mix(in srgb, var(--ink-soft) 75%, var(--paper)); }
+
+/* The dot and the line running to the next stage. */
+.stage-dot { display: flex; align-items: center; gap: 8px; }
+.stage-dot span {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 28px;
+  height: 28px;
+  box-sizing: border-box;
+  border-radius: 50%;
+  border: 2px solid var(--kraft);
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--kraft-deep);
+}
+.stage-dot::after { content: ""; flex: 1; height: 2px; background: color-mix(in srgb, var(--kraft) 40%, var(--paper)); }
+.stage-track li:first-child .stage-dot span { background: var(--kraft); border-color: var(--kraft); color: #fff; }
+.stage-track li:last-child .stage-dot::after { visibility: hidden; }
+
+.stage { border-top: 1px solid var(--line); padding: 72px 0; scroll-margin-top: 56px; }
+.stage:last-of-type { padding-bottom: 96px; }
+.stage .wrap { display: grid; grid-template-columns: 280px minmax(0, 1fr); gap: 64px; align-items: start; }
+
+.stage-head { position: sticky; top: 88px; }
+.stage-label { font-size: 14px; font-weight: 500; color: var(--kraft-deep); }
+.stage-head h2 { margin-top: 10px; font-size: 36px; }
+.stage-head p:last-child { margin-top: 10px; font-size: 16px; line-height: 1.5; color: var(--ink-soft); }
+
+.stage-cards { display: grid; grid-template-columns: minmax(0, 1fr); gap: 24px; }
+.step { min-width: 0; }
+.step-row { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; align-items: start; }
+
+.step {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  overflow: hidden;
+  scroll-margin-top: 80px;
+}
+.step-text { padding: 24px; }
+.step .shot + .step-text { border-top: 1px solid var(--line); }
+.step-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 13px;
+  color: var(--ink-soft);
+}
+.step h3 { margin-top: 8px; font-size: 22px; letter-spacing: -0.01em; }
+.step-text > h3 + p,
+.step-text > p:last-child { margin-top: 8px; font-size: 16px; line-height: 1.5; color: var(--ink-soft); }
+.step-help { background: var(--paper-deep); border-color: transparent; }
+.step-help h3 { margin-top: 0; }
+
+/* Screenshots are light in both themes, as the app's windows are. */
+.shot { display: block; width: 100%; height: auto; background: #fff; }
+.shot.crop { aspect-ratio: 376 / 236; object-fit: cover; object-position: left top; }
+/* A wide strip such as a table, shown larger from its left edge. */
+.shot.strip { aspect-ratio: var(--strip-ratio); overflow: hidden; }
+.shot.strip img { display: block; height: 100%; width: auto; max-width: none; }
+.shot.placeholder {
+  aspect-ratio: var(--strip-ratio);
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  text-align: center;
+  background: var(--paper-deep);
+}
+
+@media (max-width: 900px) {
+  .stage .wrap { grid-template-columns: minmax(0, 1fr); gap: 32px; }
+  .stage-head { position: static; }
+  .stage-track { grid-template-columns: repeat(3, minmax(0, 1fr)); row-gap: 32px; }
+  .stage-track li:nth-child(3) .stage-dot::after { visibility: hidden; }
+}
+
+@media (max-width: 640px) {
+  .tut-hero { padding: 56px 0 48px; }
+  .stage { padding: 48px 0; }
+  .step-row { grid-template-columns: minmax(0, 1fr); }
+  .stage-track { grid-template-columns: minmax(0, 1fr); }
+  .stage-dot::after { visibility: hidden; }
+}
+
+/* Configure: what an import starts from, drawn rather than screenshotted. */
+.sources { margin: 0; padding: 24px; background: var(--paper-deep); overflow-x: auto; }
+.sheet-snippet table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  color: #1d1b19;
+  font: 13px/1.3 ui-monospace, "SF Mono", Menlo, monospace;
+  border: 1px solid #d8cfc2;
+  border-radius: 8px;
+  overflow: hidden;
+}
+.sheet-snippet th, .sheet-snippet td { padding: 8px 12px; text-align: left; border-bottom: 1px solid #ece6dc; white-space: nowrap; }
+.sheet-snippet th { background: #f6f3ee; font-weight: 600; color: #5d5750; }
+.sheet-snippet tr:last-child td { border-bottom: 0; }
+.sheet-snippet td:nth-child(3), .sheet-snippet td:nth-child(4) { font-variant-numeric: tabular-nums; }
+.swatch-snippet ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+}
+.swatch-snippet li {
+  display: grid;
+  grid-template-columns: 28px auto;
+  column-gap: 12px;
+  align-items: center;
+  padding: 10px 12px;
+  border-radius: 8px;
+  /* Light in both themes, like a printed paint chart, so dark paints show. */
+  background: #fff;
+  color: #1d1b19;
+  border: 1px solid #d8cfc2;
+  font-size: 14px;
+}
+.swatch-snippet i { grid-row: span 2; width: 28px; height: 28px; border-radius: 50%; background: var(--c); box-shadow: inset 0 0 0 1px rgb(0 0 0 / 0.12); }
+.swatch-snippet b { font-weight: 600; font-variant-numeric: tabular-nums; }
+.swatch-snippet span { color: #5d5750; font-size: 13px; }
+.ways { margin: 16px 0 0; padding: 0; list-style: none; display: grid; gap: 12px; }
+.ways li { position: relative; padding-left: 20px; font-size: 16px; line-height: 1.5; color: var(--ink-soft); }
+.ways li::before { content: ""; position: absolute; left: 0; top: 0.6em; width: 6px; height: 6px; background: var(--kraft); }
+.ways b { color: var(--ink); font-weight: 600; }
+
+@media (max-width: 640px) {
+  .sources { padding: 16px; }
+  .swatch-snippet ul { grid-template-columns: 1fr 1fr; }
+}
+
+@media (prefers-reduced-motion: reduce) { .stage-track b { transition: none; } }

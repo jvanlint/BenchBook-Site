@@ -6,16 +6,15 @@
     <description>New versions of BenchBook for Windows.</description>
     <language>en</language>
     <item>
-      <title>BenchBook 1.7.0</title>
-      <description>- Add the competition entry sheet window and PDF
-- Store competition entry sheets, and read the Mac's format fixtures
-- Add Send Feedback to Settings › About
-- Show a build photo's notes in the image viewer's Info
-- Refuse damaged or hostile ZIPs, and keep titles from web pages short</description>
-      <pubDate>Fri, 18 Dec 2026 01:23:20 +00:00</pubDate>
-      <sparkle:version>1.7.0</sparkle:version>
-      <sparkle:shortVersionString>1.7.0</sparkle:shortVersionString>
-      <enclosure url="https://github.com/jvanlint/BenchBook-Windows/releases/download/v1.7.0/BenchBook-1.7.0-win-x64.zip" sparkle:version="1.7.0" sparkle:shortVersionString="1.7.0" length="104767971" sparkle:os="windows-x64" type="application/zip" sparkle:criticalUpdate="false" sparkle:signature="TANhRB3hJGlb3H19msarlC5/AOlRSdEPf4ygo7htlxcf+hzLT6VaurtzuBC/4o0JPOC7vGpW38FFoQ+yIwWODw==" />
+      <title>BenchBook 1.7.1</title>
+      <description>- Show entry sheets and feedback in the welcome, and tidy About
+- Offer a YouTube description's chapters as moments
+- Add, edit and delete a video's moments
+- Add a moment to a saved video from a timestamped link</description>
+      <pubDate>Fri, 18 Dec 2026 12:09:31 +00:00</pubDate>
+      <sparkle:version>1.7.1</sparkle:version>
+      <sparkle:shortVersionString>1.7.1</sparkle:shortVersionString>
+      <enclosure url="https://github.com/jvanlint/BenchBook-Windows/releases/download/v1.7.1/BenchBook-1.7.1-win-x64.zip" sparkle:version="1.7.1" sparkle:shortVersionString="1.7.1" length="104774054" sparkle:os="windows-x64" type="application/zip" sparkle:criticalUpdate="false" sparkle:signature="gkGuCwLUJuSmI5d+QKjUvABROr5fyLGsJM+K5Na4XuQ4K+jX6VL7n3kREEKvFu/cSsxYe5yZXFrffK1FOGDiAQ==" />
     </item>
   </channel>
 </rss>

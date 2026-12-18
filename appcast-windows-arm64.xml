@@ -6,15 +6,16 @@
     <description>New versions of BenchBook for Windows.</description>
     <language>en</language>
     <item>
-      <title>BenchBook 1.6.0</title>
-      <description>- Delete the library from Settings, backing it up first if wanted
-- Offer BenchBook's paint lists, on the Paints screen and when welcoming a new library
-- Welcome new users, offer starting points and show tips once each
-- Store Cockpit and interior parts as the Mac does, and show Material in its own column</description>
-      <pubDate>Fri, 04 Dec 2026 00:46:27 +00:00</pubDate>
-      <sparkle:version>1.6.0</sparkle:version>
-      <sparkle:shortVersionString>1.6.0</sparkle:shortVersionString>
-      <enclosure url="https://github.com/jvanlint/BenchBook-Windows/releases/download/v1.6.0/BenchBook-1.6.0-win-arm64.zip" sparkle:version="1.6.0" sparkle:shortVersionString="1.6.0" length="101952102" sparkle:os="windows-arm64" type="application/zip" sparkle:criticalUpdate="false" sparkle:signature="j5TxJNrURVWuWUUyyYORWjDRtVagYoHe9CluERyHr2cUsmDAVqbRZx5uPs2Bywcrb/XZJuSOfRpLnfUp/c7aDA==" />
+      <title>BenchBook 1.7.0</title>
+      <description>- Add the competition entry sheet window and PDF
+- Store competition entry sheets, and read the Mac's format fixtures
+- Add Send Feedback to Settings › About
+- Show a build photo's notes in the image viewer's Info
+- Refuse damaged or hostile ZIPs, and keep titles from web pages short</description>
+      <pubDate>Fri, 18 Dec 2026 01:23:20 +00:00</pubDate>
+      <sparkle:version>1.7.0</sparkle:version>
+      <sparkle:shortVersionString>1.7.0</sparkle:shortVersionString>
+      <enclosure url="https://github.com/jvanlint/BenchBook-Windows/releases/download/v1.7.0/BenchBook-1.7.0-win-arm64.zip" sparkle:version="1.7.0" sparkle:shortVersionString="1.7.0" length="102008959" sparkle:os="windows-arm64" type="application/zip" sparkle:criticalUpdate="false" sparkle:signature="32yxjl9mEs/KinaFfm/V8BwPyO/ektTAyHg+dBQcAJ3hx80O2nlPAnwThlhSwKq2zsjbLZ27NDdcavnbNhHiBA==" />
     </item>
   </channel>
 </rss>

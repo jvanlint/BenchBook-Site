@@ -7,6 +7,25 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Updates for BenchBook for Mac.</description>
     <language>en</language>
     <item>
+      <title>Version 1.7.1</title>
+      <pubDate>Fri, 18 Dec 2026 11:36:29 +0000</pubDate>
+      <sparkle:version>139</sparkle:version>
+      <sparkle:shortVersionString>1.7.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <link>https://github.com/jvanlint/BenchBook/releases/tag/v1.7.1</link>
+      <description><![CDATA[
+<h3>What's new</h3>
+<ul>
+<li><strong>Bookmark moments in videos.</strong> A video's details now always show its Moments. Add Moment… takes a time such as 12:34 with an optional title and note, and each moment can be edited or deleted. Click a moment's time to open the video right there. (<a href="https://github.com/jvanlint/BenchBook/issues/96">#96</a>)</li>
+<li><strong>Chapters become moments.</strong> When a YouTube video's description lists chapters, BenchBook offers to add them as moments, titled, in one click. (<a href="https://github.com/jvanlint/BenchBook/issues/98">#98</a>)</li>
+<li><strong>Timestamped links add a moment.</strong> Saving a link with a timestamp to a video already in the project, such as YouTube's "Copy video URL at current time", now adds a moment to that video instead of saving a second copy. It works for every form of YouTube and Vimeo address, from the Share menu and from Safari too. (<a href="https://github.com/jvanlint/BenchBook/issues/95">#95</a>)</li>
+<li><strong>A friendlier welcome.</strong> The welcome for a new library now shows competition entry sheets, and how to send us feedback.</li>
+</ul>
+<p><strong>Full Changelog</strong>: <a href="https://github.com/jvanlint/BenchBook/compare/v1.7.0...v1.7.1">https://github.com/jvanlint/BenchBook/compare/v1.7.0...v1.7.1</a></p>
+      ]]></description>
+      <enclosure url="https://github.com/jvanlint/BenchBook/releases/download/v1.7.1/BenchBook-1.7.1.zip" type="application/octet-stream" sparkle:edSignature="0s15w0yDTjmFAeXNP5Z7RDP516TDbc+7xT/YIrLOZ6QISazmCUL58BgbhH4FFecPQFIIV/dFbuQk1UL5dTYVAw==" length="11441476"></enclosure>
+    </item>
+    <item>
       <title>Version 1.7.0</title>
       <pubDate>Thu, 17 Dec 2026 03:24:54 +0000</pubDate>
       <sparkle:version>132</sparkle:version>
@@ -151,6 +170,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: +V9PwdqUU9ZQNk3nTIOiO3rgHWaSOwiymEP2LD4PsuEOb9BJN8L+llE5DEwzBqa1dvBXjIRAxHGU4Bb7T2HEDA==
-length: 11267
+edSignature: oDQfMBeqUl+qnlW6RTm8M1b04xVCaN2M+SM3AEAhJBElwVGYnAULUwYaIJ5OZh3FY+ucfwnctp8gp56x7kMKAA==
+length: 13305
 -->

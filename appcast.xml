@@ -7,6 +7,23 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Updates for BenchBook for Mac.</description>
     <language>en</language>
     <item>
+      <title>Version 1.7.2</title>
+      <pubDate>Fri, 18 Dec 2026 12:16:38 +0000</pubDate>
+      <sparkle:version>143</sparkle:version>
+      <sparkle:shortVersionString>1.7.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <link>https://github.com/jvanlint/BenchBook/releases/tag/v1.7.2</link>
+      <description><![CDATA[
+<h3>What's new</h3>
+<ul>
+<li><strong>Save Moment from Safari.</strong> While watching a YouTube or Vimeo video, right-click the page and choose Save Moment to BenchBook to bookmark where it's playing. It goes on the video in your project, or saves the video with that moment. The toolbar panel offers "Save the moment at 12:34" too, and a note you add goes on the moment. (<a href="https://github.com/jvanlint/BenchBook/issues/97">#97</a>)</li>
+<li><strong>See which videos have moments.</strong> A video's tile now says how many moments it has, such as "Video · 3 moments", as images show their notes. (<a href="https://github.com/jvanlint/BenchBook/issues/100">#100</a>)</li>
+</ul>
+<p><strong>Full Changelog</strong>: <a href="https://github.com/jvanlint/BenchBook/compare/v1.7.1...v1.7.2">https://github.com/jvanlint/BenchBook/compare/v1.7.1...v1.7.2</a></p>
+      ]]></description>
+      <enclosure url="https://github.com/jvanlint/BenchBook/releases/download/v1.7.2/BenchBook-1.7.2.zip" type="application/octet-stream" sparkle:edSignature="dV1uKYxxcGb1mZay6TDIwodgfOBA7zNsxdtSBUwPy9JdfGwq/7iNqHxR7sYYcp3CfIunaUaxXnH2RdeLeH4DBw==" length="11445476"></enclosure>
+    </item>
+    <item>
       <title>Version 1.7.1</title>
       <pubDate>Fri, 18 Dec 2026 11:36:29 +0000</pubDate>
       <sparkle:version>139</sparkle:version>
@@ -170,6 +187,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: oDQfMBeqUl+qnlW6RTm8M1b04xVCaN2M+SM3AEAhJBElwVGYnAULUwYaIJ5OZh3FY+ucfwnctp8gp56x7kMKAA==
-length: 13305
+edSignature: EvmO7wOW+2Ay1mgpnF96ya/051AUUH2HUhpd9oq+PocBQAVjHlCjpGn7BrBt+NRd632Bd+eQ8abtUJr/ZOPHCg==
+length: 14879
 -->

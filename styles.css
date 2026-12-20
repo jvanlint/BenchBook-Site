@@ -666,3 +666,20 @@ footer a { color: var(--ink-soft); }
 }
 
 @media (prefers-reduced-motion: reduce) { .stage-track b { transition: none; } }
+
+/* Privacy policy (privacy.html): one readable column under the hero. */
+
+.policy { border-top: 1px solid var(--line); padding: 64px 0 96px; }
+.policy-body { max-width: 680px; font-size: 17px; line-height: 1.6; }
+.policy-body > * + * { margin-top: 16px; }
+.policy-body h2 { margin-top: 48px; font-size: 26px; scroll-margin-top: 88px; }
+.policy-body h2 + * { margin-top: 12px; }
+.policy-body ul { padding-left: 20px; }
+.policy-body li + li { margin-top: 8px; }
+.policy-list dt { margin-top: 20px; font-weight: 600; }
+.policy-list dt:first-child { margin-top: 0; }
+.policy-list dd { margin: 4px 0 0; color: var(--ink-soft); }
+@media (max-width: 720px) {
+  .policy { padding: 48px 0 72px; }
+  .policy-body { font-size: 16px; }
+}

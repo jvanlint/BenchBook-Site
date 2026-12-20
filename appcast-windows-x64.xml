@@ -6,10 +6,10 @@
     <description>New versions of BenchBook for Windows.</description>
     <language>en</language>
     <item>
-      <title>BenchBook 1.7.3</title>
-      <description>### New: save to BenchBook from Firefox
+      <title>BenchBook 1.7.4</title>
+      <description>### New: save to BenchBook from Microsoft Edge
 
-BenchBook now has an extension for Firefox, like the Mac's Safari extension.
+The BenchBook extension now works in Microsoft Edge as well as Firefox.
 Right-click a page, an image or highlighted text and choose Save to
 BenchBook, and it's saved to the project you last used. The toolbar button
 lets you choose the project and add tags and a note. On YouTube and Vimeo,
@@ -17,27 +17,29 @@ Save Moment saves where the video is playing as a moment.
 
 **To start using it:**
 
-1. Install this update. Each time BenchBook opens, it tells Firefox where
-   to find it, so there's nothing else to set up in BenchBook.
-2. In BenchBook, open Settings and choose **Get the Firefox Extension**.
-   It's also on the release page as BenchBook-Firefox.xpi.
-3. Drag the downloaded file onto a Firefox window and choose **Add**.
+1. Install this update. Each time BenchBook opens, it tells Edge where to
+   find it, so there's nothing else to set up in BenchBook.
+2. In BenchBook, open Settings and choose **Get the Edge Extension**. It
+   opens the extension's page in the Edge Add-ons store.
+3. Choose **Get**, then **Add extension**. Edge keeps it up to date.
 
-If you move the BenchBook folder, open BenchBook once so Firefox can find it
-again. The extension needs Firefox 128 or later. It only talks to BenchBook
-on your PC, and only downloads what you choose to save.
+Microsoft is still reviewing the extension. If its store page says it can't
+be found, try again in a few days. Install this update first: the extension
+can't reach an older BenchBook.
+
+If you move the BenchBook folder, open BenchBook once so Edge can find it
+again. The extension only talks to BenchBook on your PC, and only downloads
+what you choose to save. Firefox users don't need to do anything.
 
 ### Other changes
 
-- Add Get the Firefox Extension to Settings
-- Add a Firefox extension that saves to BenchBook
-- Centre the text in tag pills
-- Let table columns be resized by dragging
-- Fix the crash when adding build photos to the entry sheet</description>
-      <pubDate>Sat, 19 Dec 2026 23:59:02 +00:00</pubDate>
-      <sparkle:version>1.7.3</sparkle:version>
-      <sparkle:shortVersionString>1.7.3</sparkle:shortVersionString>
-      <enclosure url="https://github.com/jvanlint/BenchBook-Windows/releases/download/v1.7.3/BenchBook-1.7.3-win-x64.zip" sparkle:version="1.7.3" sparkle:shortVersionString="1.7.3" length="104793844" sparkle:os="windows-x64" type="application/zip" sparkle:criticalUpdate="false" sparkle:signature="PWc19a1e5YUYYOzGgZHAo1IJJORHZK+zXsu2heFknMJ1X5MQcV2FJRfiIVorQxVMTR+G1tAfpV3c8bxpo6TtDA==" />
+- Release notes for 1.7.4: saving from Microsoft Edge
+- Allow the Edge Add-ons extension and link to it from Settings
+- Prepare the browser extension for Edge and Chrome</description>
+      <pubDate>Sun, 20 Dec 2026 05:23:35 +00:00</pubDate>
+      <sparkle:version>1.7.4</sparkle:version>
+      <sparkle:shortVersionString>1.7.4</sparkle:shortVersionString>
+      <enclosure url="https://github.com/jvanlint/BenchBook-Windows/releases/download/v1.7.4/BenchBook-1.7.4-win-x64.zip" sparkle:version="1.7.4" sparkle:shortVersionString="1.7.4" length="104794608" sparkle:os="windows-x64" type="application/zip" sparkle:criticalUpdate="false" sparkle:signature="C89OWAZZfUgNXyokIEqtSUSFLLrELyg+5qjQwJPhWUx6COMrgeCnTr/jRmqVDTXY+1CSS5kLpiigI8Bt4zTXBg==" />
     </item>
   </channel>
 </rss>

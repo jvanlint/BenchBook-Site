@@ -7,6 +7,22 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Updates for BenchBook for Mac.</description>
     <language>en</language>
     <item>
+      <title>Version 1.7.3</title>
+      <pubDate>Mon, 21 Dec 2026 02:15:11 +0000</pubDate>
+      <sparkle:version>147</sparkle:version>
+      <sparkle:shortVersionString>1.7.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <link>https://github.com/jvanlint/BenchBook/releases/tag/v1.7.3</link>
+      <description><![CDATA[
+<h3>What's new</h3>
+<ul>
+<li><strong>Add videos from a YouTube playlist.</strong> Drop or paste a playlist link into a project and BenchBook lists its videos. Untick any you don't want and choose Add Videos, and each is saved as its own video reference. Videos already in the project are greyed out. A playlist link you've already saved has Add Videos from Playlist… in its right-click menu. (<a href="https://github.com/jvanlint/BenchBook/issues/102">#102</a>)</li>
+</ul>
+<p><strong>Full Changelog</strong>: <a href="https://github.com/jvanlint/BenchBook/compare/v1.7.2...v1.7.3">https://github.com/jvanlint/BenchBook/compare/v1.7.2...v1.7.3</a></p>
+      ]]></description>
+      <enclosure url="https://github.com/jvanlint/BenchBook/releases/download/v1.7.3/BenchBook-1.7.3.zip" type="application/octet-stream" sparkle:edSignature="GH3JeSzNTTuriySxb7bdPEMZJ2YtdxyN5w1vC6bBNe/DfVxjNow1dwjlT5Tn24orScBAzs/DyZObb66RbVSqCQ==" length="11590238"></enclosure>
+    </item>
+    <item>
       <title>Version 1.7.2</title>
       <pubDate>Fri, 18 Dec 2026 12:16:38 +0000</pubDate>
       <sparkle:version>143</sparkle:version>
@@ -187,6 +203,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: EvmO7wOW+2Ay1mgpnF96ya/051AUUH2HUhpd9oq+PocBQAVjHlCjpGn7BrBt+NRd632Bd+eQ8abtUJr/ZOPHCg==
-length: 14879
+edSignature: EwZ0J+kdfgJuK2bQqw3FnamCyrdxDXVP07CDNDcQoU5eY9N4oovWELGrGVUssJZ6Vzw6vV9uq5kGOwysUtg+Dg==
+length: 16243
 -->

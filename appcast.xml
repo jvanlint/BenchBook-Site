@@ -7,6 +7,22 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Updates for BenchBook for Mac.</description>
     <language>en</language>
     <item>
+      <title>Version 1.7.4</title>
+      <pubDate>Mon, 21 Dec 2026 08:01:09 +0000</pubDate>
+      <sparkle:version>151</sparkle:version>
+      <sparkle:shortVersionString>1.7.4</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <link>https://github.com/jvanlint/BenchBook/releases/tag/v1.7.4</link>
+      <description><![CDATA[
+<h3>What's new</h3>
+<ul>
+<li><strong>Import several projects at once.</strong> File › Import Project… now lets you choose several project files. They import one after another, so a file that can't be imported is skipped without undoing the others. When a project is already in your library you can also Skip it, or tick "Do this for the rest" to be asked only once. One summary at the end lists what came in, what couldn't be imported and what you skipped. (<a href="https://github.com/jvanlint/BenchBook/issues/104">#104</a>)</li>
+</ul>
+<p><strong>Full Changelog</strong>: <a href="https://github.com/jvanlint/BenchBook/compare/v1.7.3...v1.7.4">https://github.com/jvanlint/BenchBook/compare/v1.7.3...v1.7.4</a></p>
+      ]]></description>
+      <enclosure url="https://github.com/jvanlint/BenchBook/releases/download/v1.7.4/BenchBook-1.7.4.zip" type="application/octet-stream" sparkle:edSignature="fMVRHIAfEwTf8+VP27V6yTculdUzZUctbMR/CIN0TZLkmT2UxzNXtLWENRuxVNbM/yNOF6H5OKi/UzeV8VI6BA==" length="11616667"></enclosure>
+    </item>
+    <item>
       <title>Version 1.7.3</title>
       <pubDate>Mon, 21 Dec 2026 02:15:11 +0000</pubDate>
       <sparkle:version>147</sparkle:version>
@@ -203,6 +219,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: EwZ0J+kdfgJuK2bQqw3FnamCyrdxDXVP07CDNDcQoU5eY9N4oovWELGrGVUssJZ6Vzw6vV9uq5kGOwysUtg+Dg==
-length: 16243
+edSignature: Ajrwe1uWUpTb+VfFY7+fef/n203POYNdcuEw92hTA5a0yMJRRJQeVDtZUSqPaB2cOdbY8Q6Dt4tRcn2BQyYaBQ==
+length: 17674
 -->

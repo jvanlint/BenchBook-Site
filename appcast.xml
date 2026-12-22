@@ -7,6 +7,26 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Updates for BenchBook for Mac.</description>
     <language>en</language>
     <item>
+      <title>Version 1.8.0</title>
+      <pubDate>Tue, 22 Dec 2026 06:34:45 +0000</pubDate>
+      <sparkle:version>162</sparkle:version>
+      <sparkle:shortVersionString>1.8.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <link>https://github.com/jvanlint/BenchBook/releases/tag/v1.8.0</link>
+      <description><![CDATA[
+<h3>What's new</h3>
+<ul>
+<li><strong>Favourite projects.</strong> Right-click a project in the sidebar, or use the Project menu, and choose Add to Favourites. Your favourites get their own Favourites section at the top of the sidebar, which appears once you have one. Favouriting a project doesn't change its Last Updated date. Favourites are kept in backups, but not in exported project files, since they're your own.</li>
+<li><strong>A status bar along the bottom of each project tab.</strong> Each tab's counts, such as "2 kits · 1 not owned", "25 references · 3 selected" or "4 paints · 2 to buy", now sit in one place at the bottom of the window, leaving the top for buttons and filters. It also shows when link previews are being fetched.</li>
+<li><strong>Thumbnail size.</strong> A slider in the status bar on References and Build Photos makes the tiles smaller or larger. Each tab remembers its own size.</li>
+</ul>
+<h3>Upgrading</h3>
+<p>BenchBook 1.8 updates your library the first time it opens, after saving a copy of it as "Library Before 9.0.0.store". Earlier versions of BenchBook can't open the updated library. Project files are unchanged, so BenchBook 1.7 and BenchBook for Windows still open projects exported from 1.8.</p>
+<p><strong>Full Changelog</strong>: <a href="https://github.com/jvanlint/BenchBook/compare/v1.7.5...v1.8.0">https://github.com/jvanlint/BenchBook/compare/v1.7.5...v1.8.0</a></p>
+      ]]></description>
+      <enclosure url="https://github.com/jvanlint/BenchBook/releases/download/v1.8.0/BenchBook-1.8.0.zip" type="application/octet-stream" sparkle:edSignature="huJ8KApD7OexQXsSwaIPEzIx9zlKfvGTxEjM1ObMMdi7Kx4r2ZLyoZ2Z95gTeGE1w5U7p+389pYbLIFX/NvhCw==" length="11977095"></enclosure>
+    </item>
+    <item>
       <title>Version 1.7.5</title>
       <pubDate>Tue, 22 Dec 2026 03:27:13 +0000</pubDate>
       <sparkle:version>157</sparkle:version>
@@ -242,6 +262,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 85DWwjT+n1g4zWcCKZymEf8YzeXo7apitT/NtILz/Ty0azzV7qsW4iE5r033yXdPnAsrN23iawtICdnbGWJaDg==
-length: 19726
+edSignature: U9Y3L5tTjjYDCqi9CyKChUPZ0+vvbRTmPz5FZC70gSNpY4UbCFTDUfNaZy2bwRI3ooWHSG2ZdFZ08RS0jOv9DA==
+length: 21860
 -->

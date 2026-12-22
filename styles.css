@@ -242,6 +242,14 @@ kbd {
 .shot.cropped { width: auto; max-width: 100%; border-radius: 12px; border: 1px solid var(--line); filter: none; box-shadow: var(--shadow); }
 
 /* Text above, a wide screenshot below. */
+/* Saving a moment in Safari, then the moments in BenchBook. */
+.moment-steps { display: grid; gap: 32px; }
+.moment-steps figure { margin: 0; }
+.moment-steps img { display: block; width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--line); box-shadow: var(--shadow); background: #fff; }
+.moment-steps figure + figure { justify-self: end; width: min(100%, 470px); }
+.moment-steps figcaption { margin-top: 10px; font-size: 14px; color: var(--ink-soft); }
+.moment-steps figcaption b { display: inline-grid; place-items: center; width: 20px; height: 20px; margin-right: 6px; border-radius: 50%; background: var(--kraft-deep); color: #fff; font-size: 12px; }
+
 /* A project file going between a Mac and a PC, above the export sheet. */
 .travel { margin: 0; display: grid; justify-items: center; gap: 28px; padding: 40px 24px; border-radius: 16px; background: var(--paper-deep); }
 .travel-route { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; justify-content: center; font-size: 14px; }

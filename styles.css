@@ -242,6 +242,11 @@ kbd {
 .shot.cropped { width: auto; max-width: 100%; border-radius: 12px; border: 1px solid var(--line); filter: none; box-shadow: var(--shadow); }
 
 /* Text above, a wide screenshot below. */
+/* Two welcome steps, side by side, the second a little lower. */
+.welcome-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; align-items: start; }
+.welcome-pair img { display: block; width: 100%; height: auto; filter: drop-shadow(0 1px 2px rgb(40 30 15 / 0.08)) drop-shadow(0 16px 32px rgb(40 30 15 / 0.18)); }
+.welcome-pair img + img { margin-top: 48px; }
+
 .feature.wide, .feature.wide.flip { grid-template-columns: minmax(0, 1fr); gap: 40px; }
 .feature.wide.flip .feature-text { order: 0; }
 .feature.wide .feature-text { max-width: 760px; }

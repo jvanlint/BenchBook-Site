@@ -7,6 +7,29 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Updates for BenchBook for Mac.</description>
     <language>en</language>
     <item>
+      <title>Version 1.7.5</title>
+      <pubDate>Tue, 22 Dec 2026 03:27:13 +0000</pubDate>
+      <sparkle:version>157</sparkle:version>
+      <sparkle:shortVersionString>1.7.5</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <link>https://github.com/jvanlint/BenchBook/releases/tag/v1.7.5</link>
+      <description><![CDATA[
+<h3>What's new</h3>
+<ul>
+<li><strong>Project photos and status tags in the sidebar.</strong> Each project now shows its project photo, or a short monogram such as "F18" when it has none, and its status as a coloured tag: Researching, In Progress, Paused or Completed.</li>
+<li><strong>Any image can be the project photo.</strong> Right-click an image in References and choose Set as Project Photo, as you already could with build photos. A star marks it, and it travels with the project when you export it.</li>
+<li><strong>Square project photo in the title bar.</strong> The project photo next to the project's name is no longer drawn as a circle.</li>
+<li><strong>New icons</strong> for New Note and Import from Photos.</li>
+</ul>
+<h3>Fixed</h3>
+<ul>
+<li><strong>Links saved from Safari now get their thumbnails and details.</strong> Videos and webpages saved with the Safari extension were left without a preview until you refreshed them by hand, even with "Fetch webpage previews and video details" turned on. Images saved from Safari also now get their suggested titles and notes. Links you've already saved fill in the next time BenchBook opens.</li>
+</ul>
+<p><strong>Full Changelog</strong>: <a href="https://github.com/jvanlint/BenchBook/compare/v1.7.4...v1.7.5">https://github.com/jvanlint/BenchBook/compare/v1.7.4...v1.7.5</a></p>
+      ]]></description>
+      <enclosure url="https://github.com/jvanlint/BenchBook/releases/download/v1.7.5/BenchBook-1.7.5.zip" type="application/octet-stream" sparkle:edSignature="QCwQ9mEqXSgvrhYAy9MxKSrxGk3EP5fkrYHCvChMHe1FO1OmJQoD5ai4OpM6RagQiXmIFnlY0rqu0NE7kMM0BA==" length="11644193"></enclosure>
+    </item>
+    <item>
       <title>Version 1.7.4</title>
       <pubDate>Mon, 21 Dec 2026 08:01:09 +0000</pubDate>
       <sparkle:version>151</sparkle:version>
@@ -219,6 +242,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: Ajrwe1uWUpTb+VfFY7+fef/n203POYNdcuEw92hTA5a0yMJRRJQeVDtZUSqPaB2cOdbY8Q6Dt4tRcn2BQyYaBQ==
-length: 17674
+edSignature: 85DWwjT+n1g4zWcCKZymEf8YzeXo7apitT/NtILz/Ty0azzV7qsW4iE5r033yXdPnAsrN23iawtICdnbGWJaDg==
+length: 19726
 -->

@@ -6,49 +6,49 @@
     <description>New versions of BenchBook for Windows.</description>
     <language>en</language>
     <item>
-      <title>BenchBook 1.7.5</title>
-      <description>### New: project photos in the sidebar
+      <title>BenchBook 1.8.0</title>
+      <description>### New: favourite projects
 
-Each project in the sidebar now starts with its project photo. A project
-without one shows a short monogram instead, such as "AH" for AH-64E or
-"F18" for F-18E Super Hornet. The status is a small coloured tag beside the
-name: Researching, In Progress, Paused or Completed.
+Right-click a project in the sidebar and choose **Add to Favourites**. Your
+favourites get their own section at the top of the sidebar, and the status
+filter never hides them. Favouriting a project doesn't change its
+last-updated date.
 
-Any image in References can now be the project photo, not just a build
-photo. Right-click it and choose **Set as Project Photo**. A star marks it
-on its tile.
+Backups keep your favourites. Exported project files leave them out, as
+they're your own.
 
-### New: import several projects at once
+Your library moves to a new format the first time 1.8.0 opens it. BenchBook
+keeps a copy of the old one first, as "BenchBook Before 9.0.0.db". Earlier
+versions of BenchBook can't open the upgraded library.
 
-Choose **+** beside Projects, then **Import Project…**, and pick as many
-project files as you like. If a project is already in your library, you can
-Replace it, Keep Both or Skip it, and "Do this for the rest" saves asking
-again. At the end, one summary lists what came in.
+### New: add a YouTube playlist's videos
 
-Import Project… has moved to the **+** button. It used to be in the filter
-menu.
+Paste or drop a YouTube playlist link into a project, and BenchBook lists
+the playlist's videos. Untick any you don't want, then choose **Add Videos**.
+Each one is saved as its own video link. Videos already in the project are
+shown but can't be added again.
 
-### Moving between a Mac and a PC
+A playlist link saved from your browser is kept as a webpage. Right-click
+it and choose **Add Videos from Playlist…** to add its videos. That works
+for a video saved while watching a playlist, too.
 
-Projects move between BenchBook for Mac and Windows as project files: use
-Export Project… on one and Import Project… on the other. A whole library
-backup only restores on the kind of computer that made it. Restoring a Mac
-backup on Windows now says so and explains what to do instead.
+### New: a status bar
+
+Each project tab now has a slim bar along the bottom with its counts, such
+as "25 references · 3 selected" or "4 paints · 2 to buy". While link
+previews are being fetched, it says so. On References and Build Photos, a
+slider on the right makes the thumbnails smaller or larger.
 
 ### Other changes
 
-- Release notes for 1.7.5
-- Say where Windows imports a project after exporting one
-- Move Import Project… to the + button
-- Note in CLAUDE.md how far Windows has caught up with the Mac
-- Show project photos and status tags in the sidebar
-- Let an image reference be the project photo
-- Import several projects at once
-- Explain that a Mac backup restores only on a Mac</description>
-      <pubDate>Tue, 22 Dec 2026 03:59:03 +00:00</pubDate>
-      <sparkle:version>1.7.5</sparkle:version>
-      <sparkle:shortVersionString>1.7.5</sparkle:shortVersionString>
-      <enclosure url="https://github.com/jvanlint/BenchBook-Windows/releases/download/v1.7.5/BenchBook-1.7.5-win-x64.zip" sparkle:version="1.7.5" sparkle:shortVersionString="1.7.5" length="104802401" sparkle:os="windows-x64" type="application/zip" sparkle:criticalUpdate="false" sparkle:signature="wDcKbxCoc3W41tBKnw0HI3PCsaKgSf3JVJ8rYdCBdJUnvvU39VqfE6DMK60uQ+HEz38CbQV9kTsMZjI4+8y4AA==" />
+- Release notes for 1.8.0
+- Add a status bar along the bottom of a project's tabs
+- Add favourite projects
+- Add a YouTube playlist's videos as references</description>
+      <pubDate>Tue, 22 Dec 2026 06:46:26 +00:00</pubDate>
+      <sparkle:version>1.8.0</sparkle:version>
+      <sparkle:shortVersionString>1.8.0</sparkle:shortVersionString>
+      <enclosure url="https://github.com/jvanlint/BenchBook-Windows/releases/download/v1.8.0/BenchBook-1.8.0-win-x64.zip" sparkle:version="1.8.0" sparkle:shortVersionString="1.8.0" length="104824569" sparkle:os="windows-x64" type="application/zip" sparkle:criticalUpdate="false" sparkle:signature="rdXxYeNejYVoKr0uVrvCvn4HnDBD4IlJrkqgg8/CC8oBj167mDuvvAvRYuYn6cMOUmnYcoHTos3sY6yrDWIoBA==" />
     </item>
   </channel>
 </rss>

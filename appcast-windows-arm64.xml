@@ -6,40 +6,49 @@
     <description>New versions of BenchBook for Windows.</description>
     <language>en</language>
     <item>
-      <title>BenchBook 1.7.4</title>
-      <description>### New: save to BenchBook from Microsoft Edge
+      <title>BenchBook 1.7.5</title>
+      <description>### New: project photos in the sidebar
 
-The BenchBook extension now works in Microsoft Edge as well as Firefox.
-Right-click a page, an image or highlighted text and choose Save to
-BenchBook, and it's saved to the project you last used. The toolbar button
-lets you choose the project and add tags and a note. On YouTube and Vimeo,
-Save Moment saves where the video is playing as a moment.
+Each project in the sidebar now starts with its project photo. A project
+without one shows a short monogram instead, such as "AH" for AH-64E or
+"F18" for F-18E Super Hornet. The status is a small coloured tag beside the
+name: Researching, In Progress, Paused or Completed.
 
-**To start using it:**
+Any image in References can now be the project photo, not just a build
+photo. Right-click it and choose **Set as Project Photo**. A star marks it
+on its tile.
 
-1. Install this update. Each time BenchBook opens, it tells Edge where to
-   find it, so there's nothing else to set up in BenchBook.
-2. In BenchBook, open Settings and choose **Get the Edge Extension**. It
-   opens the extension's page in the Edge Add-ons store.
-3. Choose **Get**, then **Add extension**. Edge keeps it up to date.
+### New: import several projects at once
 
-Microsoft is still reviewing the extension. If its store page says it can't
-be found, try again in a few days. Install this update first: the extension
-can't reach an older BenchBook.
+Choose **+** beside Projects, then **Import Project…**, and pick as many
+project files as you like. If a project is already in your library, you can
+Replace it, Keep Both or Skip it, and "Do this for the rest" saves asking
+again. At the end, one summary lists what came in.
 
-If you move the BenchBook folder, open BenchBook once so Edge can find it
-again. The extension only talks to BenchBook on your PC, and only downloads
-what you choose to save. Firefox users don't need to do anything.
+Import Project… has moved to the **+** button. It used to be in the filter
+menu.
+
+### Moving between a Mac and a PC
+
+Projects move between BenchBook for Mac and Windows as project files: use
+Export Project… on one and Import Project… on the other. A whole library
+backup only restores on the kind of computer that made it. Restoring a Mac
+backup on Windows now says so and explains what to do instead.
 
 ### Other changes
 
-- Release notes for 1.7.4: saving from Microsoft Edge
-- Allow the Edge Add-ons extension and link to it from Settings
-- Prepare the browser extension for Edge and Chrome</description>
-      <pubDate>Sun, 20 Dec 2026 05:23:35 +00:00</pubDate>
-      <sparkle:version>1.7.4</sparkle:version>
-      <sparkle:shortVersionString>1.7.4</sparkle:shortVersionString>
-      <enclosure url="https://github.com/jvanlint/BenchBook-Windows/releases/download/v1.7.4/BenchBook-1.7.4-win-arm64.zip" sparkle:version="1.7.4" sparkle:shortVersionString="1.7.4" length="102035613" sparkle:os="windows-arm64" type="application/zip" sparkle:criticalUpdate="false" sparkle:signature="wMmQh4xTpro5b5OedjPHXXs43Xp0rIOnxI3e6JloxKdPkmHlNcy1Chf5b9y0NL50Q/yFeo6uqhzPnfJySqprDQ==" />
+- Release notes for 1.7.5
+- Say where Windows imports a project after exporting one
+- Move Import Project… to the + button
+- Note in CLAUDE.md how far Windows has caught up with the Mac
+- Show project photos and status tags in the sidebar
+- Let an image reference be the project photo
+- Import several projects at once
+- Explain that a Mac backup restores only on a Mac</description>
+      <pubDate>Tue, 22 Dec 2026 03:59:03 +00:00</pubDate>
+      <sparkle:version>1.7.5</sparkle:version>
+      <sparkle:shortVersionString>1.7.5</sparkle:shortVersionString>
+      <enclosure url="https://github.com/jvanlint/BenchBook-Windows/releases/download/v1.7.5/BenchBook-1.7.5-win-arm64.zip" sparkle:version="1.7.5" sparkle:shortVersionString="1.7.5" length="102043404" sparkle:os="windows-arm64" type="application/zip" sparkle:criticalUpdate="false" sparkle:signature="5E84PoItd0t4mXf+KM/RPBZzQ9SdDbsBvdxb+eee5HNl+GZxbuyJjwSOChL+zLRM9Rak/1O9PqyaWXulyeNRCg==" />
     </item>
   </channel>
 </rss>

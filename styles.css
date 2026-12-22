@@ -653,3 +653,8 @@ footer a { color: var(--ink-soft); }
 .moment-pair { display: grid; grid-template-columns: 1.4fr 1fr; gap: 24px; align-items: center; }
 .moment-pair img { display: block; width: 100%; height: auto; border-radius: 10px; border: 1px solid var(--line); background: #fff; }
 @media (max-width: 700px) { .moment-pair { grid-template-columns: 1fr; } }
+/* Tutorial: right-click menus for an image and for text, then the notice. */
+.browser-shots { display: grid; grid-template-columns: 0.75fr 1.25fr; gap: 20px; align-items: center; }
+.browser-shots img { display: block; width: 100%; height: auto; border-radius: 10px; border: 1px solid var(--line); }
+.browser-shots .browser-notice { grid-column: 1 / -1; justify-self: center; width: min(100%, 332px); border: 0; border-radius: 14px; filter: drop-shadow(0 8px 20px rgb(40 30 15 / 0.18)); }
+@media (max-width: 700px) { .browser-shots { grid-template-columns: 1fr; } }

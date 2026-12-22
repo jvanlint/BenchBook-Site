@@ -643,3 +643,12 @@ footer a { color: var(--ink-soft); }
   .policy { padding: 48px 0 72px; }
   .policy-body { font-size: 16px; }
 }
+
+/* Tutorial: a dialog or panel from the app, at its own size on the tinted ground. */
+.dialog-shot { display: grid; place-items: center; }
+.dialog-shot img { display: block; width: 100%; max-width: 340px; height: auto; filter: drop-shadow(0 1px 2px rgb(40 30 15 / 0.08)) drop-shadow(0 12px 24px rgb(40 30 15 / 0.16)); }
+.step-row .dialog-shot img { max-width: 440px; }
+/* Tutorial: saving a moment in the browser, then the moments in BenchBook. */
+.moment-pair { display: grid; grid-template-columns: 1.4fr 1fr; gap: 24px; align-items: center; }
+.moment-pair img { display: block; width: 100%; height: auto; border-radius: 10px; border: 1px solid var(--line); background: #fff; }
+@media (max-width: 700px) { .moment-pair { grid-template-columns: 1fr; } }

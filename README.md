@@ -28,7 +28,7 @@ python3 -m http.server 8000   # then visit http://localhost:8000
 ## Before publishing
 
 - **Screenshots** in `assets/screens/` are captures of BenchBook's own windows (`screencapture -l <window id> -o`), so the corners stay transparent and the page adds the shadow. Some photos in them carry third-party watermarks (JetPhotos); replace those shots if anyone objects. Retake a shot by capturing the same window at a similar size and overwriting the file.
-- **Tutorial page.** Steps 10 (Build Photos tab) and 11 (Entry Sheet window) show placeholders, marked with a comment, until screenshots are taken. The steps name menu items and shortcuts from the app, so check them when the app changes. Its menu links back to sections of `index.html`.
+- **Tutorial page.** The steps name menu items and shortcuts from the app, so check them when the app changes. Its menu links back to sections of `index.html`.
 - **Support.** The support address, support@deadfrogstudios.com, is in the Support section and both footers.
 - **Videos** link to YouTube instead of embedding players, so the page loads nothing from YouTube. Each card's thumbnail is a 640×360 copy of the video's YouTube thumbnail, saved in `assets/videos/`. To add a video, copy a card in the Videos section (`#tutorials`) and add its thumbnail.
 - **Download link.** Buttons point to `github.com/jvanlint/BenchBook/releases/latest`, which always serves the newest release.

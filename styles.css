@@ -352,57 +352,6 @@ footer .wrap { display: flex; gap: 24px; flex-wrap: wrap; align-items: center; }
 footer nav { display: flex; flex-wrap: wrap; gap: 8px 20px; margin-left: auto; }
 footer a { color: var(--ink-soft); }
 
-/* Competition entry sheet: the exported PDF, drawn as printed pages on a
-   kraft board. The pages stay black on white in dark mode, as printed. */
-
-.sheets { margin: 0; }
-.sheet-stack {
-  position: relative;
-  aspect-ratio: 5 / 4;
-  border-radius: 16px;
-  background: var(--kraft);
-  background: color-mix(in srgb, var(--kraft) 78%, var(--paper));
-  overflow: hidden;
-  container-type: inline-size;
-}
-.sheet {
-  position: absolute;
-  width: 46%;
-  aspect-ratio: 1 / 1.414;
-  padding: 4.5% 4%;
-  background: #fff;
-  color: #111;
-  font-size: 1.55cqw;
-  line-height: 1.35;
-  box-shadow: 0 1px 2px rgb(40 30 15 / 0.18), 0 16px 32px -12px rgb(40 30 15 / 0.4);
-  display: flex;
-  flex-direction: column;
-}
-.sheet-front { left: 5%; top: 9%; transform: rotate(-2deg); z-index: 1; }
-.sheet-back { right: 5%; top: 6%; transform: rotate(1.5deg); }
-.sheet h3 { font-size: 2em; font-weight: 700; letter-spacing: 0; line-height: 1.15; }
-.sheet h4 { margin: 1.2em 0 0.4em; font-size: 1.35em; font-weight: 600; }
-.sheet-back h4 { margin-top: 0; }
-.sheet dl { display: grid; grid-template-columns: 7.2em 1fr; gap: 0.2em 0.4em; margin: 1em 0 0; }
-.sheet dt { font-weight: 600; }
-.sheet dd { margin: 0; }
-.sheet-photo { margin-top: 0.8em; aspect-ratio: 1172 / 863; overflow: hidden; }
-/* The photo sits inside a window screenshot: show the photo only. */
-.sheet-photo img { display: block; width: 127.13%; margin-top: -4.44%; }
-.sheet-caption { margin-top: 0.5em; font-weight: 600; text-align: center; }
-.sheet-notes { margin: 0.3em 0 0; padding-left: 1.4em; }
-.sheet-enclosed { margin-top: 1em; color: #6b6b6b; font-style: italic; }
-.sheet-footer { margin-top: auto; padding-top: 1em; text-align: center; font-size: 0.75em; color: #6b6b6b; }
-.sheets figcaption { margin-top: 12px; font-size: 14px; color: var(--ink-soft); }
-.placeholder-note {
-  display: inline-block;
-  margin-top: 8px;
-  padding: 4px 8px;
-  border: 1px dashed var(--kraft-deep);
-  border-radius: 6px;
-  font-size: 13px;
-  color: var(--kraft-deep);
-}
 
 /* Help and feedback */
 
@@ -495,10 +444,6 @@ footer a { color: var(--ink-soft); }
   .highlights, .mac-grid, .tutorial-grid, .paint-list-grid { grid-template-columns: 1fr; }
   .paint-steps { padding: 20px; }
   .support { padding: 28px 20px; }
-  .sheet-stack { aspect-ratio: 4 / 5; }
-  .sheet { width: 64%; font-size: 2.1cqw; }
-  .sheet-front { left: 6%; top: 4%; }
-  .sheet-back { right: 4%; top: auto; bottom: 4%; }
 }
 
 /* Tutorial page (tutorial.html): four stages, each a heading beside its
@@ -591,14 +536,6 @@ footer a { color: var(--ink-soft); }
 /* A wide strip such as a table, shown larger from its left edge. */
 .shot.strip { aspect-ratio: var(--strip-ratio); overflow: hidden; }
 .shot.strip img { display: block; height: 100%; width: auto; max-width: none; }
-.shot.placeholder {
-  aspect-ratio: var(--strip-ratio);
-  display: grid;
-  place-items: center;
-  padding: 24px;
-  text-align: center;
-  background: var(--paper-deep);
-}
 
 @media (max-width: 900px) {
   .stage .wrap { grid-template-columns: minmax(0, 1fr); gap: 32px; }

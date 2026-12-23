@@ -7,6 +7,26 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Updates for BenchBook for Mac.</description>
     <language>en</language>
     <item>
+      <title>Version 1.9.0</title>
+      <pubDate>Wed, 23 Dec 2026 03:27:53 +0000</pubDate>
+      <sparkle:version>169</sparkle:version>
+      <sparkle:shortVersionString>1.9.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <link>https://github.com/jvanlint/BenchBook/releases/tag/v1.9.0</link>
+      <description><![CDATA[
+<h3>What's new</h3>
+<ul>
+<li><strong>Ovals on images and build photos.</strong> In the image viewer and Compare, choose Box or Oval beside Draw, then drag across a feature. Hold Shift while drawing or resizing for a circle (or a square box). Ovals are numbered and take notes just like boxes, and print as ovals on entry sheets. Right-click a note to Change to Oval or Change to Box. Your choice of shape is remembered.</li>
+<li><strong>Getting ready for iCloud.</strong> Under the hood, your library is now in a form that can sync with iCloud between your Macs, which is coming in a later version. Nothing changes for you yet: your photos and PDFs stay where they are, and nothing leaves your Mac.</li>
+<li><strong>Safer backups.</strong> Backups, restores and the copy made before an upgrade now include everything SwiftData keeps beside the library.</li>
+</ul>
+<h3>Upgrading</h3>
+<p>BenchBook 1.9 updates your library the first time it opens, after saving a copy of it as "Library Before 10.0.0.store". Earlier versions of BenchBook can't open the updated library. Project files are unchanged, so BenchBook 1.8 and BenchBook for Windows still open projects exported from 1.9; there, an oval shows as a box.</p>
+<p><strong>Full Changelog</strong>: <a href="https://github.com/jvanlint/BenchBook/compare/v1.8.0...v1.9.0">https://github.com/jvanlint/BenchBook/compare/v1.8.0...v1.9.0</a></p>
+      ]]></description>
+      <enclosure url="https://github.com/jvanlint/BenchBook/releases/download/v1.9.0/BenchBook-1.9.0.zip" type="application/octet-stream" sparkle:edSignature="CDskPqIAVOLRlqGFKNxGvnl1pqy/FEBayzUVd3ooGF7gXQY/xx7tXVsbdJ0AtJXBe1g4GqC7K5w+T6mT3KlQDw==" length="12347939"></enclosure>
+    </item>
+    <item>
       <title>Version 1.8.0</title>
       <pubDate>Tue, 22 Dec 2026 06:34:45 +0000</pubDate>
       <sparkle:version>162</sparkle:version>
@@ -262,6 +282,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: U9Y3L5tTjjYDCqi9CyKChUPZ0+vvbRTmPz5FZC70gSNpY4UbCFTDUfNaZy2bwRI3ooWHSG2ZdFZ08RS0jOv9DA==
-length: 21860
+edSignature: PJCfuhYhq3zZthFRj1cIWfppD3nBDvMVTk54vcx7o2CwOqT8M1/qa13KsnSnHqd3Mki4KO83LBcimYdYVeMVDw==
+length: 23963
 -->

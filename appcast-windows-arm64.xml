@@ -6,49 +6,33 @@
     <description>New versions of BenchBook for Windows.</description>
     <language>en</language>
     <item>
-      <title>BenchBook 1.8.0</title>
-      <description>### New: favourite projects
+      <title>BenchBook 1.9.0</title>
+      <description>### New: draw ovals
 
-Right-click a project in the sidebar and choose **Add to Favourites**. Your
-favourites get their own section at the top of the sidebar, and the status
-filter never hides them. Favouriting a project doesn't change its
-last-updated date.
+You can now draw ovals as well as boxes on images and build photos. Choose
+**Box** or **Oval** beside **Draw** in the image viewer or in Compare.
+BenchBook remembers your choice. Hold Shift while you draw or resize to make
+a square or a circle.
 
-Backups keep your favourites. Exported project files leave them out, as
-they're your own.
+To change a note's shape, right-click its title in the Notes list and
+choose **Change to Oval** or **Change to Box**. The note keeps its number
+and text.
 
-Your library moves to a new format the first time 1.8.0 opens it. BenchBook
-keeps a copy of the old one first, as "BenchBook Before 9.0.0.db". Earlier
-versions of BenchBook can't open the upgraded library.
-
-### New: add a YouTube playlist's videos
-
-Paste or drop a YouTube playlist link into a project, and BenchBook lists
-the playlist's videos. Untick any you don't want, then choose **Add Videos**.
-Each one is saved as its own video link. Videos already in the project are
-shown but can't be added again.
-
-A playlist link saved from your browser is kept as a webpage. Right-click
-it and choose **Add Videos from Playlist…** to add its videos. That works
-for a video saved while watching a playlist, too.
-
-### New: a status bar
-
-Each project tab now has a slim bar along the bottom with its counts, such
-as "25 references · 3 selected" or "4 paints · 2 to buy". While link
-previews are being fetched, it says so. On References and Build Photos, a
-slider on the right makes the thumbnails smaller or larger.
+Entry sheets print each note in its own shape.
 
 ### Other changes
 
-- Release notes for 1.8.0
-- Add a status bar along the bottom of a project's tabs
-- Add favourite projects
-- Add a YouTube playlist's videos as references</description>
-      <pubDate>Tue, 22 Dec 2026 06:46:26 +00:00</pubDate>
-      <sparkle:version>1.8.0</sparkle:version>
-      <sparkle:shortVersionString>1.8.0</sparkle:shortVersionString>
-      <enclosure url="https://github.com/jvanlint/BenchBook-Windows/releases/download/v1.8.0/BenchBook-1.8.0-win-arm64.zip" sparkle:version="1.8.0" sparkle:shortVersionString="1.8.0" length="102065563" sparkle:os="windows-arm64" type="application/zip" sparkle:criticalUpdate="false" sparkle:signature="tkPmJj7KEuZz65hCgpL8U8gSTdM5NX2a9x1P3jfkqggnWZiO3p3sY5pvip7WyYhA2Ib9tMEforgsQJus/vJeBA==" />
+- Entry sheets now include ovals drawn in BenchBook for Mac. They were
+  left out before.
+- Projects and backups from BenchBook for Mac 1.9.0 can't be opened yet.
+  This will be fixed in a later update.
+
+- Add release notes for 1.9.0
+- Draw ovals as well as boxes on images and build photos</description>
+      <pubDate>Thu, 24 Dec 2026 03:29:10 +00:00</pubDate>
+      <sparkle:version>1.9.0</sparkle:version>
+      <sparkle:shortVersionString>1.9.0</sparkle:shortVersionString>
+      <enclosure url="https://github.com/jvanlint/BenchBook-Windows/releases/download/v1.9.0/BenchBook-1.9.0-win-arm64.zip" sparkle:version="1.9.0" sparkle:shortVersionString="1.9.0" length="102067983" sparkle:os="windows-arm64" type="application/zip" sparkle:criticalUpdate="false" sparkle:signature="Npayhb7xfhgUISy2hw8FS7tMfXSTW/1lL6q3qmhgxx7hHzCpBC3nd09p04Y12oVCLHznzIn6E31b5BdsFBgqAA==" />
     </item>
   </channel>
 </rss>

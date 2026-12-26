@@ -6,33 +6,65 @@
     <description>New versions of BenchBook for Windows.</description>
     <language>en</language>
     <item>
-      <title>BenchBook 1.9.0</title>
-      <description>### New: draw ovals
+      <title>BenchBook 2.0.0</title>
+      <description>### New: an Aftermarket catalogue
 
-You can now draw ovals as well as boxes on images and build photos. Choose
-**Box** or **Oval** beside **Draw** in the image viewer or in Compare.
-BenchBook remembers your choice. Hold Shift while you draw or resize to make
-a square or a circle.
+Aftermarket parts now have their own catalogue, like Kits. Choose
+**Aftermarket** in the sidebar to see every decal sheet, resin set and
+photo-etch fret you own or want. You can filter by brand, type, scale, status
+and ownership. You can import a Scalemates stash export, and export your
+parts to a CSV file.
 
-To change a note's shape, right-click its title in the Notes list and
-choose **Change to Oval** or **Change to Box**. The note keeps its number
-and text.
+Each part can be owned or wanted. It has a status, a rating, prices, a scale
+and the kit it fits. A part can belong to a project or just sit in the
+catalogue. In a project's Aftermarket tab, choose **Add from Aftermarket…**
+to use parts you already have. Removing a part from a project keeps it in
+the catalogue. Parts a project needs now appear on the Shopping List.
 
-Entry sheets print each note in its own shape.
+Your existing parts are upgraded when BenchBook opens your library. A part
+that was ordered, or that you weren't using, gets a line in its notes saying
+so.
+
+### New: a checklist for each project
+
+Click **Checklist** on a project's command bar, or press Ctrl+Shift+K, to
+show a to-do list beside the project. Add items, tick them off, and drag
+them into order. **Hide Ticked** keeps the list short. Search finds
+checklist items too.
+
+### New: sort references
+
+The **Sort** menu at the end of the References filter bar sorts by name or
+date added. Choose **Custom Order** and drag tiles to arrange them yourself.
+**Move to Start** and **Move to End** are on the right-click menu.
+
+### New: Cross Out on PDFs
+
+The PDF viewer has a **Cross Out** tool, after Arrow. Drag a box to cross out
+a part or step. Hold Shift for a square.
 
 ### Other changes
 
-- Entry sheets now include ovals drawn in BenchBook for Mac. They were
-  left out before.
-- Projects and backups from BenchBook for Mac 1.9.0 can't be opened yet.
-  This will be fixed in a later update.
+- Type 72 in a Scale field and BenchBook writes 1:72.
+- Deleting a project now keeps its kits and aftermarket parts in your
+  catalogues.
+- Projects exported from BenchBook for Mac 1.9.0 and 2.0.0 can now be
+  imported.
+- This version updates your library. Earlier versions of BenchBook can't
+  open it afterwards. BenchBook keeps a copy of your library from before the
+  update, named "BenchBook Before 13.0.0.db".
 
-- Add release notes for 1.9.0
-- Draw ovals as well as boxes on images and build photos</description>
-      <pubDate>Thu, 24 Dec 2026 03:29:10 +00:00</pubDate>
-      <sparkle:version>1.9.0</sparkle:version>
-      <sparkle:shortVersionString>1.9.0</sparkle:shortVersionString>
-      <enclosure url="https://github.com/jvanlint/BenchBook-Windows/releases/download/v1.9.0/BenchBook-1.9.0-win-arm64.zip" sparkle:version="1.9.0" sparkle:shortVersionString="1.9.0" length="102067983" sparkle:os="windows-arm64" type="application/zip" sparkle:criticalUpdate="false" sparkle:signature="Npayhb7xfhgUISy2hw8FS7tMfXSTW/1lL6q3qmhgxx7hHzCpBC3nd09p04Y12oVCLHznzIn6E31b5BdsFBgqAA==" />
+- Add the 2.0.0 release notes
+- Add the Aftermarket catalogue, library schema 13.0.0
+- Add a checklist to each project
+- Sort references by name, date added or a custom order
+- Cross Out on PDFs
+- Type 72 for a scale of 1:72
+- Note that the Edge extension is live in the store</description>
+      <pubDate>Sat, 26 Dec 2026 12:01:46 +00:00</pubDate>
+      <sparkle:version>2.0.0</sparkle:version>
+      <sparkle:shortVersionString>2.0.0</sparkle:shortVersionString>
+      <enclosure url="https://github.com/jvanlint/BenchBook-Windows/releases/download/v2.0.0/BenchBook-2.0.0-win-arm64.zip" sparkle:version="2.0.0" sparkle:shortVersionString="2.0.0" length="102115819" sparkle:os="windows-arm64" type="application/zip" sparkle:criticalUpdate="false" sparkle:signature="U8CV75gwOvz4YNyUoJN0Eq+dP9AE4RXkdUCIhIJlpludKil8u3B3A3nCHADg83HvF+SKVuw2/n4ynTnMQ7lLCQ==" />
     </item>
   </channel>
 </rss>

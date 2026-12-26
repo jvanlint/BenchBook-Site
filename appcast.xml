@@ -7,6 +7,47 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Updates for BenchBook for Mac.</description>
     <language>en</language>
     <item>
+      <title>Version 2.0.0</title>
+      <pubDate>Sat, 26 Dec 2026 10:57:36 +0000</pubDate>
+      <sparkle:version>186</sparkle:version>
+      <sparkle:shortVersionString>2.0.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <link>https://github.com/jvanlint/BenchBook/releases/tag/v2.0.0</link>
+      <description><![CDATA[
+<h3>iCloud sync between Macs</h3>
+<p>Turn it on in Settings › iCloud on each Mac, and they share one library: projects, kits, paints, references, photos and PDFs. It's off until you turn it on.</p>
+<ul>
+<li>Everything goes to the private database of your own iCloud account. Only you can see it.</li>
+<li>Photos and PDFs count against your iCloud storage.</li>
+<li>To restore a backup, turn sync off first.</li>
+<li>BenchBook for Windows doesn't sync. Move projects between Mac and Windows as project files, as before.</li>
+</ul>
+<h3>Aftermarket catalogue</h3>
+<p>Aftermarket parts now have their own catalogue in the sidebar, like Kits (<a href="https://github.com/jvanlint/BenchBook/issues/119">#119</a>).</p>
+<ul>
+<li>Each part is one physical item, in one project at most, with Owned, Status, Rating, prices and For Sale, as for kits.</li>
+<li>Scale and Fits are now separate fields.</li>
+<li>There are two new types, Airframe and 3D decals.</li>
+<li>Import a Scalemates stash on either screen: kits go to Kits, and decals, masks and detail sets go to Aftermarket.</li>
+<li>Needed parts appear on the shopping list.</li>
+<li>Deleting a project keeps its parts in the catalogue.</li>
+<li>Your existing parts are converted when you first open the new version:</li>
+<li>Using becomes WIP, and Used becomes Built.</li>
+<li>Considering and Ordered become Not Owned, and Ordered is added to their notes.</li>
+<li>Not using parts leave their project and stay in the catalogue, with "Not used for &lt;project&gt;" added to their notes.</li>
+</ul>
+<h3>Also new</h3>
+<ul>
+<li><strong>Checklist</strong> (<a href="https://github.com/jvanlint/BenchBook/issues/120">#120</a>): each project has a list of things to check or do, in a panel on the right (⇧⌘K).</li>
+<li><strong>Sort references</strong> (<a href="https://github.com/jvanlint/BenchBook/issues/116">#116</a>) by name, date added, or your own order, set by dragging.</li>
+<li><strong>Cross Out on PDFs</strong> (<a href="https://github.com/jvanlint/BenchBook/issues/118">#118</a>).</li>
+<li><strong>Type 72 for a scale of 1:72</strong> (<a href="https://github.com/jvanlint/BenchBook/issues/117">#117</a>).</li>
+</ul>
+<p>Your library is upgraded when you first open this version, and BenchBook keeps a copy of it from before the upgrade. Older versions of BenchBook can't open the upgraded library.</p>
+      ]]></description>
+      <enclosure url="https://github.com/jvanlint/BenchBook/releases/download/v2.0.0/BenchBook-2.0.0.zip" type="application/octet-stream" sparkle:edSignature="tIIAC96ta6tRIXoNs4+cavLlPkMt/34JPlN7fvL+3M0MQ4FBec5SrElpjVznIuqRHJk6k2hFufytO03zYz7SAw==" length="14078352"></enclosure>
+    </item>
+    <item>
       <title>Version 1.9.0</title>
       <pubDate>Wed, 23 Dec 2026 03:27:53 +0000</pubDate>
       <sparkle:version>169</sparkle:version>
@@ -282,6 +323,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: PJCfuhYhq3zZthFRj1cIWfppD3nBDvMVTk54vcx7o2CwOqT8M1/qa13KsnSnHqd3Mki4KO83LBcimYdYVeMVDw==
-length: 23963
+edSignature: K1f4vc79JTThYTi6BddKxIz9sPZuD0oJujhmMMg54L42oQhYaPsKKVHCnnoPvRJNNfUzQhokCMsa/nJel9F4Cg==
+length: 27034
 -->

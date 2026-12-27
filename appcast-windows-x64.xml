@@ -6,65 +6,43 @@
     <description>New versions of BenchBook for Windows.</description>
     <language>en</language>
     <item>
-      <title>BenchBook 2.0.0</title>
-      <description>### New: an Aftermarket catalogue
+      <title>BenchBook 2.0.1</title>
+      <description>### New: AVIF images
 
-Aftermarket parts now have their own catalogue, like Kits. Choose
-**Aftermarket** in the sidebar to see every decal sheet, resin set and
-photo-etch fret you own or want. You can filter by brand, type, scale, status
-and ownership. You can import a Scalemates stash export, and export your
-parts to a CSV file.
+Many websites now use AVIF images. BenchBook now accepts them as
+references, build photos and kit or part pictures, by dragging, pasting,
+Add or Choose Image…, sharing, or the browser extension. They're kept
+exactly as they are.
 
-Each part can be owned or wanted. It has a status, a rating, prices, a scale
-and the kit it fits. A part can belong to a project or just sit in the
-catalogue. In a project's Aftermarket tab, choose **Add from Aftermarket…**
-to use parts you already have. Removing a part from a project keeps it in
-the catalogue. Parts a project needs now appear on the Shopping List.
+Windows shows AVIF images with Microsoft's free AV1 Video Extension, which
+most Windows 11 PCs already have. If yours doesn't, the picture says so.
+Get the extension from the Microsoft Store, or use Open in Default App.
 
-Your existing parts are upgraded when BenchBook opens your library. A part
-that was ordered, or that you weren't using, gets a line in its notes saying
-so.
+### New: notes in the catalogues
 
-### New: a checklist for each project
-
-Click **Checklist** on a project's command bar, or press Ctrl+Shift+K, to
-show a to-do list beside the project. Add items, tick them off, and drag
-them into order. **Hide Ticked** keeps the list short. Search finds
-checklist items too.
-
-### New: sort references
-
-The **Sort** menu at the end of the References filter bar sorts by name or
-date added. Choose **Custom Order** and drag tiles to arrange them yourself.
-**Move to Start** and **Move to End** are on the right-click menu.
-
-### New: Cross Out on PDFs
-
-The PDF viewer has a **Cross Out** tool, after Arrow. Drag a box to cross out
-a part or step. Hold Shift for a square.
+The Kits, Aftermarket and Paints screens have a Notes column. It shows the
+first line of the notes, with "…" when there's more. Hover over it to see
+the whole note. To hide it, right-click a heading. The Paints screen's
+columns can now be hidden too, except Brand and Name.
 
 ### Other changes
 
-- Type 72 in a Scale field and BenchBook writes 1:72.
-- Deleting a project now keeps its kits and aftermarket parts in your
-  catalogues.
-- Projects exported from BenchBook for Mac 1.9.0 and 2.0.0 can now be
-  imported.
-- This version updates your library. Earlier versions of BenchBook can't
-  open it afterwards. BenchBook keeps a copy of your library from before the
-  update, named "BenchBook Before 13.0.0.db".
+- Dragging an image from a web page in Chrome, Edge, Brave or Vivaldi
+  could close BenchBook without a message. It's now added, or BenchBook
+  explains why it couldn't be read.
+- Tables no longer squeeze their columns until the text is cut off. In a
+  narrow window, they scroll left and right instead. A column can now be
+  dragged wider than the window.
 
-- Add the 2.0.0 release notes
-- Add the Aftermarket catalogue, library schema 13.0.0
-- Add a checklist to each project
-- Sort references by name, date added or a custom order
-- Cross Out on PDFs
-- Type 72 for a scale of 1:72
-- Note that the Edge extension is live in the store</description>
-      <pubDate>Sat, 26 Dec 2026 12:01:46 +00:00</pubDate>
-      <sparkle:version>2.0.0</sparkle:version>
-      <sparkle:shortVersionString>2.0.0</sparkle:shortVersionString>
-      <enclosure url="https://github.com/jvanlint/BenchBook-Windows/releases/download/v2.0.0/BenchBook-2.0.0-win-x64.zip" sparkle:version="2.0.0" sparkle:shortVersionString="2.0.0" length="104874826" sparkle:os="windows-x64" type="application/zip" sparkle:criticalUpdate="false" sparkle:signature="08uQLA/rSvvFnnYbR8FbZaweAgDMbpnlz10HzXQ54ZQDo6UDCnxfn22Zbr+sA5KFkuUWPDlFBVqNwl+GbwoUCQ==" />
+- Add the 2.0.1 release notes
+- Show notes in the catalogues as BenchBook for Mac does
+- Accept AVIF images in references and build photos
+- Let tables scroll sideways, and show the start of notes
+- Stop BenchBook closing when an image is dragged in from a browser</description>
+      <pubDate>Sun, 27 Dec 2026 23:11:58 +00:00</pubDate>
+      <sparkle:version>2.0.1</sparkle:version>
+      <sparkle:shortVersionString>2.0.1</sparkle:shortVersionString>
+      <enclosure url="https://github.com/jvanlint/BenchBook-Windows/releases/download/v2.0.1/BenchBook-2.0.1-win-x64.zip" sparkle:version="2.0.1" sparkle:shortVersionString="2.0.1" length="104878403" sparkle:os="windows-x64" type="application/zip" sparkle:criticalUpdate="false" sparkle:signature="zBA9FPygiG5IJnl844I5GCuSbb0/wmyt1r10+0IPyL9UDtQrOpyJEmFOxPWtYbR5muVEAj4p6pG0D/My4fQEBQ==" />
     </item>
   </channel>
 </rss>

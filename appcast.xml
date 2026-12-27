@@ -7,6 +7,23 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Updates for BenchBook for Mac.</description>
     <language>en</language>
     <item>
+      <title>Version 2.0.1</title>
+      <pubDate>Sun, 27 Dec 2026 22:30:19 +0000</pubDate>
+      <sparkle:version>189</sparkle:version>
+      <sparkle:shortVersionString>2.0.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <link>https://github.com/jvanlint/BenchBook/releases/tag/v2.0.1</link>
+      <description><![CDATA[
+<h3>What's new</h3>
+<ul>
+<li><strong>AVIF images.</strong> References and build photos now accept AVIF images, alongside JPEG, PNG, WebP and HEIC. Drag them in, paste them, share them from another app or save them from the browser extension. The image info panel names the format.</li>
+<li><strong>Notes in the catalogues.</strong> The Kits, Aftermarket and Paints catalogues have a Notes column showing the first line of each note, with "…" when there's more. Hover over it to read the whole note. Right-click a column heading to hide it, like the other columns. The Paints catalogue's columns can now be hidden too, except Brand and Name.</li>
+</ul>
+<p><strong>Full Changelog</strong>: <a href="https://github.com/jvanlint/BenchBook/compare/v2.0.0...v2.0.1">https://github.com/jvanlint/BenchBook/compare/v2.0.0...v2.0.1</a></p>
+      ]]></description>
+      <enclosure url="https://github.com/jvanlint/BenchBook/releases/download/v2.0.1/BenchBook-2.0.1.zip" type="application/octet-stream" sparkle:edSignature="Du8OJ7Zi4EFF0nPh4EXb3hLrxFe3t4fpuLzbglB3gShsKQUJjMmL31s3ULCyPiV0hjoEpljMkLfe2ARdF3jMBA==" length="14093972"></enclosure>
+    </item>
+    <item>
       <title>Version 2.0.0</title>
       <pubDate>Sat, 26 Dec 2026 10:57:36 +0000</pubDate>
       <sparkle:version>186</sparkle:version>
@@ -323,6 +340,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: K1f4vc79JTThYTi6BddKxIz9sPZuD0oJujhmMMg54L42oQhYaPsKKVHCnnoPvRJNNfUzQhokCMsa/nJel9F4Cg==
-length: 27034
+edSignature: RrMkagbT0iGZuX9IEP1PUm+56K80ntnYc4d+L/DIEOnij59TwRzw/tRSp3nKby90rpxgUA2UQRuNXvTqxW3qDw==
+length: 28577
 -->

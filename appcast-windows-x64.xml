@@ -6,19 +6,21 @@
     <description>New versions of BenchBook for Windows.</description>
     <language>en</language>
     <item>
-      <title>BenchBook 2.0.2</title>
+      <title>BenchBook 2.0.3</title>
       <description>### Other changes
 
-- Images dragged from a web page in Chrome, Edge, Brave, Vivaldi and other
-  Chromium browsers are now added. In 2.0.1, BenchBook said "The process
-  has no package identity" instead. Firefox already worked.
+- The image viewer's arrows now step through a project's images in the
+  order the References grid shows them, following its sort (Name, Date
+  Added or Custom Order) and its direction. Before, they went in the order
+  the images were stored. The PDF viewer's previous and next buttons
+  follow the same order.
 
-- Add the 2.0.2 release notes
-- Read images dragged from Chrome, Edge and other Chromium browsers</description>
-      <pubDate>Mon, 28 Dec 2026 12:10:50 +00:00</pubDate>
-      <sparkle:version>2.0.2</sparkle:version>
-      <sparkle:shortVersionString>2.0.2</sparkle:shortVersionString>
-      <enclosure url="https://github.com/jvanlint/BenchBook-Windows/releases/download/v2.0.2/BenchBook-2.0.2-win-x64.zip" sparkle:version="2.0.2" sparkle:shortVersionString="2.0.2" length="104879460" sparkle:os="windows-x64" type="application/zip" sparkle:criticalUpdate="false" sparkle:signature="UpCe6IEasT46en12Stw23TvxwjVW0O9ZqZEdeRmjbbu62Bfo8UKpt+REmO0P3hdFg0A178A/YtsYLpJbhZsgDA==" />
+- Add the 2.0.3 release notes
+- Step through images and PDFs in the order the References grid shows them</description>
+      <pubDate>Mon, 28 Dec 2026 22:33:57 +00:00</pubDate>
+      <sparkle:version>2.0.3</sparkle:version>
+      <sparkle:shortVersionString>2.0.3</sparkle:shortVersionString>
+      <enclosure url="https://github.com/jvanlint/BenchBook-Windows/releases/download/v2.0.3/BenchBook-2.0.3-win-x64.zip" sparkle:version="2.0.3" sparkle:shortVersionString="2.0.3" length="104879603" sparkle:os="windows-x64" type="application/zip" sparkle:criticalUpdate="false" sparkle:signature="SrdNUy86aGtuEXck7ToFjWVfzkBhtp9fUCZbTiipsJvzH/hCBGdGjM7tYWujNtxK3g+rlmn8BiBaStyjsmbmDg==" />
     </item>
   </channel>
 </rss>

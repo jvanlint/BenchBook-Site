@@ -7,6 +7,22 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Updates for BenchBook for Mac.</description>
     <language>en</language>
     <item>
+      <title>Version 2.0.2</title>
+      <pubDate>Mon, 28 Dec 2026 23:13:05 +0000</pubDate>
+      <sparkle:version>193</sparkle:version>
+      <sparkle:shortVersionString>2.0.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <link>https://github.com/jvanlint/BenchBook/releases/tag/v2.0.2</link>
+      <description><![CDATA[
+<h3>What's fixed</h3>
+<ul>
+<li><strong>Previous and Next follow your sort order.</strong> In the image viewer, Compare and the PDF viewer, Previous and Next now step through a project's images or PDFs in the same order as the References tab: Name, Date Added or Custom Order, whichever way round you've chosen. Before, they always went newest first.</li>
+</ul>
+<p><strong>Full Changelog</strong>: <a href="https://github.com/jvanlint/BenchBook/compare/v2.0.1...v2.0.2">https://github.com/jvanlint/BenchBook/compare/v2.0.1...v2.0.2</a></p>
+      ]]></description>
+      <enclosure url="https://github.com/jvanlint/BenchBook/releases/download/v2.0.2/BenchBook-2.0.2.zip" type="application/octet-stream" sparkle:edSignature="ibuZWhX7lFI9C/fHNX21GPseMYFXGtA9CzHs90eTIqE4mqqB1kZYSQzQiJEvTDhr19Zw8n6ZAnkIe9LfQyVAAA==" length="14082428"></enclosure>
+    </item>
+    <item>
       <title>Version 2.0.1</title>
       <pubDate>Sun, 27 Dec 2026 22:30:19 +0000</pubDate>
       <sparkle:version>189</sparkle:version>
@@ -340,6 +356,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: RrMkagbT0iGZuX9IEP1PUm+56K80ntnYc4d+L/DIEOnij59TwRzw/tRSp3nKby90rpxgUA2UQRuNXvTqxW3qDw==
-length: 28577
+edSignature: Gn2WVKUa11/Wb3GJW3thttcwfBWJQ8NEt9/dyhmbfMLRZqDasp4c54FplijREfHZA6ClmjL98DhSBpFKfN3dCw==
+length: 29827
 -->

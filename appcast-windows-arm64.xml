@@ -6,43 +6,19 @@
     <description>New versions of BenchBook for Windows.</description>
     <language>en</language>
     <item>
-      <title>BenchBook 2.0.1</title>
-      <description>### New: AVIF images
+      <title>BenchBook 2.0.2</title>
+      <description>### Other changes
 
-Many websites now use AVIF images. BenchBook now accepts them as
-references, build photos and kit or part pictures, by dragging, pasting,
-Add or Choose Image…, sharing, or the browser extension. They're kept
-exactly as they are.
+- Images dragged from a web page in Chrome, Edge, Brave, Vivaldi and other
+  Chromium browsers are now added. In 2.0.1, BenchBook said "The process
+  has no package identity" instead. Firefox already worked.
 
-Windows shows AVIF images with Microsoft's free AV1 Video Extension, which
-most Windows 11 PCs already have. If yours doesn't, the picture says so.
-Get the extension from the Microsoft Store, or use Open in Default App.
-
-### New: notes in the catalogues
-
-The Kits, Aftermarket and Paints screens have a Notes column. It shows the
-first line of the notes, with "…" when there's more. Hover over it to see
-the whole note. To hide it, right-click a heading. The Paints screen's
-columns can now be hidden too, except Brand and Name.
-
-### Other changes
-
-- Dragging an image from a web page in Chrome, Edge, Brave or Vivaldi
-  could close BenchBook without a message. It's now added, or BenchBook
-  explains why it couldn't be read.
-- Tables no longer squeeze their columns until the text is cut off. In a
-  narrow window, they scroll left and right instead. A column can now be
-  dragged wider than the window.
-
-- Add the 2.0.1 release notes
-- Show notes in the catalogues as BenchBook for Mac does
-- Accept AVIF images in references and build photos
-- Let tables scroll sideways, and show the start of notes
-- Stop BenchBook closing when an image is dragged in from a browser</description>
-      <pubDate>Sun, 27 Dec 2026 23:11:58 +00:00</pubDate>
-      <sparkle:version>2.0.1</sparkle:version>
-      <sparkle:shortVersionString>2.0.1</sparkle:shortVersionString>
-      <enclosure url="https://github.com/jvanlint/BenchBook-Windows/releases/download/v2.0.1/BenchBook-2.0.1-win-arm64.zip" sparkle:version="2.0.1" sparkle:shortVersionString="2.0.1" length="102119407" sparkle:os="windows-arm64" type="application/zip" sparkle:criticalUpdate="false" sparkle:signature="bpAjsjEzOTzLVH6GevgBbxWxGW7N+bgMoNPWgt1333B85qXaDhoW6Gb32cZNJdmAfT9AkLr30v57Z67fBvPyCQ==" />
+- Add the 2.0.2 release notes
+- Read images dragged from Chrome, Edge and other Chromium browsers</description>
+      <pubDate>Mon, 28 Dec 2026 12:10:50 +00:00</pubDate>
+      <sparkle:version>2.0.2</sparkle:version>
+      <sparkle:shortVersionString>2.0.2</sparkle:shortVersionString>
+      <enclosure url="https://github.com/jvanlint/BenchBook-Windows/releases/download/v2.0.2/BenchBook-2.0.2-win-arm64.zip" sparkle:version="2.0.2" sparkle:shortVersionString="2.0.2" length="102120449" sparkle:os="windows-arm64" type="application/zip" sparkle:criticalUpdate="false" sparkle:signature="9odlOTAwayzNKVa+LpNrZXQPgs8Sw3hZq3Kb7zMlpN/ZSaIijtw4jxX4JyctaikdOiW1EdIb1J7B+fKBwtw0Cg==" />
     </item>
   </channel>
 </rss>

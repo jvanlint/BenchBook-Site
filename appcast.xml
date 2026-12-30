@@ -7,6 +7,24 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Updates for BenchBook for Mac.</description>
     <language>en</language>
     <item>
+      <title>Version 2.0.3</title>
+      <pubDate>Wed, 30 Dec 2026 12:41:34 +0000</pubDate>
+      <sparkle:version>207</sparkle:version>
+      <sparkle:shortVersionString>2.0.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <link>https://github.com/jvanlint/BenchBook/releases/tag/v2.0.3</link>
+      <description><![CDATA[
+<h3>What's new</h3>
+<ul>
+<li><strong>Markdown in notes.</strong> Notes on projects, kits, aftermarket parts, paints and references show <strong>bold</strong>, *italic*, ~~strikethrough~~, `code` and links formatted. Headings and lists show as you typed them. Your notes are still stored as plain text, so nothing changes for existing notes or for iCloud sync.</li>
+<li><strong>A notes editor.</strong> Edit Notes… in each editor opens a larger window with your notes on the left and a live preview on the right. Use the toolbar or ⌘B, ⌘I, ⇧⌘X, ⌘E and ⌘K to format the selected text. Switch between Edit, Split and Preview; BenchBook remembers your choice. Written notes in References get the same toolbar and preview.</li>
+<li><strong>New kits start as not owned.</strong> A kit you add is often one you haven't bought yet, so Owned now starts off. (<a href="https://github.com/jvanlint/BenchBook/issues/128">#128</a>)</li>
+</ul>
+<p><strong>Full Changelog</strong>: <a href="https://github.com/jvanlint/BenchBook/compare/v2.0.2...v2.0.3">https://github.com/jvanlint/BenchBook/compare/v2.0.2...v2.0.3</a></p>
+      ]]></description>
+      <enclosure url="https://github.com/jvanlint/BenchBook/releases/download/v2.0.3/BenchBook-2.0.3.zip" type="application/octet-stream" sparkle:edSignature="led1k17DKr9B/dqRBKRUyRII6G97y7hAut0aY3OdV9tDWX8zIzn2kUQTipc/4zVrO5yHi87Ura+85V/TEgtfBQ==" length="14223907"></enclosure>
+    </item>
+    <item>
       <title>Version 2.0.2</title>
       <pubDate>Mon, 28 Dec 2026 23:13:05 +0000</pubDate>
       <sparkle:version>193</sparkle:version>
@@ -356,6 +374,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: Gn2WVKUa11/Wb3GJW3thttcwfBWJQ8NEt9/dyhmbfMLRZqDasp4c54FplijREfHZA6ClmjL98DhSBpFKfN3dCw==
-length: 29827
+edSignature: 5qANF5GSCsYO/hqE2/NO+nXZzf2q1TjmyfzQGSy3m/BYgW8uwW/GgdoRGj2bSii5mw1mce6OEU0pxpdTzN1RAQ==
+length: 31660
 -->

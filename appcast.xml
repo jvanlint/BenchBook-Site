@@ -7,6 +7,26 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Updates for BenchBook for Mac.</description>
     <language>en</language>
     <item>
+      <title>Version 2.1.0</title>
+      <pubDate>Fri, 01 Jan 2027 02:07:48 +0000</pubDate>
+      <sparkle:version>215</sparkle:version>
+      <sparkle:shortVersionString>2.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <link>https://github.com/jvanlint/BenchBook/releases/tag/v2.1.0</link>
+      <description><![CDATA[
+<h3>What's new</h3>
+<ul>
+<li><strong>Richer notes.</strong> Notes now show headings, bulleted and numbered lists, task lists, quotes, code blocks, tables and horizontal rules, as well as bold, italic and links. The notes editor has a second row of buttons for them: Heading (⌥⌘1–3), Bulleted List, Numbered List, Task List, Quote, Code Block, Table and Horizontal Rule. (<a href="https://github.com/jvanlint/BenchBook/issues/130">#130</a>)</li>
+<li><strong>Print notes.</strong> Print… (⌘P) in the notes editor prints a note just as the Preview shows it, headed by what it belongs to. Save as PDF from the print panel. (<a href="https://github.com/jvanlint/BenchBook/issues/131">#131</a>)</li>
+<li><strong>Preview follows the Markdown.</strong> In Split, the Preview scrolls along with the Markdown as you scroll. (<a href="https://github.com/jvanlint/BenchBook/issues/131">#131</a>)</li>
+<li><strong>Sort projects by status.</strong> The sidebar's Sort By menu adds Status: Researching, In Progress, Paused, then Completed.</li>
+<li>The numbers in a numbered list now line up.</li>
+</ul>
+<p><strong>Full Changelog</strong>: <a href="https://github.com/jvanlint/BenchBook/compare/v2.0.3...v2.1.0">https://github.com/jvanlint/BenchBook/compare/v2.0.3...v2.1.0</a></p>
+      ]]></description>
+      <enclosure url="https://github.com/jvanlint/BenchBook/releases/download/v2.1.0/BenchBook-2.1.0.zip" type="application/octet-stream" sparkle:edSignature="R/NyXK0K0uxcjmSU12BZMyxJK1rnryyR8DyXlcB/KdpB5DcTFpzoYI4bin5/E+UJRgKUJ7zc2pgixavbsCRvBQ==" length="14465698"></enclosure>
+    </item>
+    <item>
       <title>Version 2.0.3</title>
       <pubDate>Wed, 30 Dec 2026 12:41:34 +0000</pubDate>
       <sparkle:version>207</sparkle:version>
@@ -374,6 +394,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 5qANF5GSCsYO/hqE2/NO+nXZzf2q1TjmyfzQGSy3m/BYgW8uwW/GgdoRGj2bSii5mw1mce6OEU0pxpdTzN1RAQ==
-length: 31660
+edSignature: +qYJXE1c6x7/vACXLpIeUrG5MNqp7h7ffBtOqnsLkOW+3jh0TbrWwY2aK0ApcNeWXHvEXB2Zg7PDnuxp4PLDBQ==
+length: 33648
 -->

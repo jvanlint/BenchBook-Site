@@ -4,7 +4,7 @@
     {
       "file": "AK_AIR_AFV_paints.csv",
       "brand": "AK Interactive",
-      "paints": 200,
+      "paints": 476,
       "ranges": [
         {
           "name": "AFV",
@@ -34,6 +34,107 @@
             "#80825B",
             "#909388",
             "#685247"
+          ]
+        },
+        {
+          "name": "Acrylic",
+          "paints": 179,
+          "type": "Water-based acrylic",
+          "swatches": [
+            "#E6E7DB",
+            "#393C35",
+            "#EAE43E",
+            "#EF7039",
+            "#9B4B35",
+            "#65553A",
+            "#3C4F32",
+            "#0B3533"
+          ]
+        },
+        {
+          "name": "Intense",
+          "paints": 11,
+          "type": "Water-based acrylic",
+          "swatches": [
+            "#FFFFFF",
+            "#040406",
+            "#FEC422",
+            "#6A526A",
+            "#74486C",
+            "#F2692D",
+            "#7A4828",
+            "#196432"
+          ]
+        },
+        {
+          "name": "Figures",
+          "paints": 40,
+          "type": "Water-based acrylic",
+          "swatches": [
+            "#7A4831",
+            "#341A1F",
+            "#6F8D4B",
+            "#3F3625",
+            "#213117",
+            "#6A7177",
+            "#132334",
+            "#494329"
+          ]
+        },
+        {
+          "name": "Metallic",
+          "paints": 22,
+          "type": "Water-based acrylic",
+          "swatches": [
+            "#A77D42",
+            "#615625",
+            "#897824",
+            "#479197",
+            "#927D90",
+            "#1A7842",
+            "#A0A6A2",
+            "#979C96"
+          ]
+        },
+        {
+          "name": "Ink",
+          "paints": 12,
+          "type": "Water-based acrylic",
+          "swatches": [
+            "#130202",
+            "#00605D",
+            "#555647",
+            "#030207",
+            "#6DBE45",
+            "#066946",
+            "#021420",
+            "#0A0700"
+          ]
+        },
+        {
+          "name": "Pastel",
+          "paints": 6,
+          "type": "Water-based acrylic",
+          "swatches": [
+            "#FCD777",
+            "#FCD777",
+            "#F4BE9E",
+            "#FDE1ED",
+            "#F49C56",
+            "#F49C56"
+          ]
+        },
+        {
+          "name": "Auxiliary",
+          "paints": 6,
+          "type": "Other",
+          "swatches": [
+            "#646464",
+            "#646464",
+            "#656565",
+            "#646464",
+            "#636363",
+            "#636363"
           ]
         }
       ]

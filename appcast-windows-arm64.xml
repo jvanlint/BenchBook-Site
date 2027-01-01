@@ -6,28 +6,51 @@
     <description>New versions of BenchBook for Windows.</description>
     <language>en</language>
     <item>
-      <title>BenchBook 2.0.5</title>
-      <description>### Other changes
+      <title>BenchBook 2.1.0</title>
+      <description>### New: Markdown in notes
 
-- Build Photos headings show the date, or Completed, with the number of
-  photos in a pill, as on the Mac. Before, they could show
-  "BenchBook.App.Views.PhotoGroup" instead.
-- A new kit starts with Owned unticked. Tick it for a kit you already have.
-  Kits that aren't owned go on the Shopping List while their project isn't
-  Completed.
+Notes can now use Markdown, and show it formatted. Type `**bold**`,
+`*italic*`, `~~strikethrough~~`, `` `code` `` and `[links](https://…)`, as
+well as headings, bulleted, numbered and task lists, quotes, code blocks,
+tables and horizontal lines. Your notes are stored as plain text, as before,
+so nothing needs converting.
 
-- Release notes for 2.0.5
-- The first Build Photos heading shows its date and count pill
-- New kits start with Owned unticked
-- The first Build Photos heading shows its date and count pill too
-- Build Photos headings show their count in a pill, as on the Mac
-- Build Photos headings all show the date and count in the same style
-- Show the first group's heading too
-- Show the date or Completed above each group of build photos</description>
-      <pubDate>Wed, 30 Dec 2026 08:08:37 +00:00</pubDate>
-      <sparkle:version>2.0.5</sparkle:version>
-      <sparkle:shortVersionString>2.0.5</sparkle:shortVersionString>
-      <enclosure url="https://github.com/jvanlint/BenchBook-Windows/releases/download/v2.0.5/BenchBook-2.0.5-win-arm64.zip" sparkle:version="2.0.5" sparkle:shortVersionString="2.0.5" length="102121008" sparkle:os="windows-arm64" type="application/zip" sparkle:criticalUpdate="false" sparkle:signature="Xre16eoUFTqBOfIBFHgdd1vCdbdTnBcXuRqyz5qeWKFEVcOj+FZWzIJ2nBJRS6nwVM2fmDtcP1bm1cmc3DJhBg==" />
+Project, kit, part, paint and reference editors show the notes formatted.
+Click **Add Notes…** or **Edit Notes…** to open the Notes editor. It has a
+toolbar for each format, with shortcuts such as Ctrl+B for bold, and shows the
+Markdown beside a live preview. Choose **Edit**, **Split** or **Preview** to
+see one or both. **Save** puts the notes into the editor underneath, which
+still needs its own Save. New Note and Edit Note have the same toolbar and
+preview.
+
+The Notes column and note tiles show the first lines formatted. Tooltips,
+build photo captions and Search show the text without the Markdown.
+
+### New: print notes
+
+Click the printer button, or press Ctrl+P, in the Notes editor or the Note
+editor to print the note as the preview shows it. Choose **Microsoft Print
+to PDF** to save it as a PDF.
+
+### New: sort projects by status
+
+The sidebar's **Sort By** menu now has **Status**: Researching, In Progress,
+Paused, then Completed.
+
+### Other changes
+
+- Text boxes that hold several lines now open with all of them. Before, note
+  text on images, PDF markup notes, video moment notes and the entry sheet's
+  longer fields could open with only their first line. Saving then kept only
+  that line. If a note looks shorter than it should, that may be why.
+
+- Release notes for 2.1.0
+- Sort projects by status
+- Show Markdown in notes, with a Notes editor and printing</description>
+      <pubDate>Fri, 01 Jan 2027 02:04:45 +00:00</pubDate>
+      <sparkle:version>2.1.0</sparkle:version>
+      <sparkle:shortVersionString>2.1.0</sparkle:shortVersionString>
+      <enclosure url="https://github.com/jvanlint/BenchBook-Windows/releases/download/v2.1.0/BenchBook-2.1.0-win-arm64.zip" sparkle:version="2.1.0" sparkle:shortVersionString="2.1.0" length="102155014" sparkle:os="windows-arm64" type="application/zip" sparkle:criticalUpdate="false" sparkle:signature="aMOvavf351GoaeM5yNJOqGX88SYsUeHOMKxXwfGWE7RPAxHDWcK4Ya28i3NFF4HcjxO6BfzBt+Wm5V9ys9F8DA==" />
     </item>
   </channel>
 </rss>

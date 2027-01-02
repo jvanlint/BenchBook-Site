@@ -6,51 +6,23 @@
     <description>New versions of BenchBook for Windows.</description>
     <language>en</language>
     <item>
-      <title>BenchBook 2.1.0</title>
-      <description>### New: Markdown in notes
+      <title>BenchBook 2.1.1</title>
+      <description>### Other changes
 
-Notes can now use Markdown, and show it formatted. Type `**bold**`,
-`*italic*`, `~~strikethrough~~`, `` `code` `` and `[links](https://…)`, as
-well as headings, bulleted, numbered and task lists, quotes, code blocks,
-tables and horizontal lines. Your notes are stored as plain text, as before,
-so nothing needs converting.
+- Zooming in or out in the image viewer and Compare now goes up or down one
+  step with each click, even when you click quickly. Before, some clicks
+  moved the picture sideways without changing the zoom.
+- In a project's References, dragging a tile to the top or bottom of the
+  grid now scrolls it, faster nearer the edge. You can move a tile to any
+  place in Custom Order in one drag.
 
-Project, kit, part, paint and reference editors show the notes formatted.
-Click **Add Notes…** or **Edit Notes…** to open the Notes editor. It has a
-toolbar for each format, with shortcuts such as Ctrl+B for bold, and shows the
-Markdown beside a live preview. Choose **Edit**, **Split** or **Preview** to
-see one or both. **Save** puts the notes into the editor underneath, which
-still needs its own Save. New Note and Edit Note have the same toolbar and
-preview.
-
-The Notes column and note tiles show the first lines formatted. Tooltips,
-build photo captions and Search show the text without the Markdown.
-
-### New: print notes
-
-Click the printer button, or press Ctrl+P, in the Notes editor or the Note
-editor to print the note as the preview shows it. Choose **Microsoft Print
-to PDF** to save it as a PDF.
-
-### New: sort projects by status
-
-The sidebar's **Sort By** menu now has **Status**: Researching, In Progress,
-Paused, then Completed.
-
-### Other changes
-
-- Text boxes that hold several lines now open with all of them. Before, note
-  text on images, PDF markup notes, video moment notes and the entry sheet's
-  longer fields could open with only their first line. Saving then kept only
-  that line. If a note looks shorter than it should, that may be why.
-
-- Release notes for 2.1.0
-- Sort projects by status
-- Show Markdown in notes, with a Notes editor and printing</description>
-      <pubDate>Fri, 01 Jan 2027 02:04:45 +00:00</pubDate>
-      <sparkle:version>2.1.0</sparkle:version>
-      <sparkle:shortVersionString>2.1.0</sparkle:shortVersionString>
-      <enclosure url="https://github.com/jvanlint/BenchBook-Windows/releases/download/v2.1.0/BenchBook-2.1.0-win-arm64.zip" sparkle:version="2.1.0" sparkle:shortVersionString="2.1.0" length="102155014" sparkle:os="windows-arm64" type="application/zip" sparkle:criticalUpdate="false" sparkle:signature="aMOvavf351GoaeM5yNJOqGX88SYsUeHOMKxXwfGWE7RPAxHDWcK4Ya28i3NFF4HcjxO6BfzBt+Wm5V9ys9F8DA==" />
+- Release notes for 2.1.1
+- Scroll the References grid while dragging a tile near its edge
+- Make each zoom step in the image viewer and Compare take effect</description>
+      <pubDate>Sat, 02 Jan 2027 13:52:27 +00:00</pubDate>
+      <sparkle:version>2.1.1</sparkle:version>
+      <sparkle:shortVersionString>2.1.1</sparkle:shortVersionString>
+      <enclosure url="https://github.com/jvanlint/BenchBook-Windows/releases/download/v2.1.1/BenchBook-2.1.1-win-arm64.zip" sparkle:version="2.1.1" sparkle:shortVersionString="2.1.1" length="102155572" sparkle:os="windows-arm64" type="application/zip" sparkle:criticalUpdate="false" sparkle:signature="fy319P/9yLpT9Qcxj2tcT1tRpb5rdfk6ikJmHgcdUI1YP67Cu6vfbqjzkwTlAwgV31K1BQ8AZ1x4sWUmNf+LBg==" />
     </item>
   </channel>
 </rss>

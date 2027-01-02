@@ -6,23 +6,20 @@
     <description>New versions of BenchBook for Windows.</description>
     <language>en</language>
     <item>
-      <title>BenchBook 2.1.1</title>
+      <title>BenchBook 2.1.2</title>
       <description>### Other changes
 
-- Zooming in or out in the image viewer and Compare now goes up or down one
-  step with each click, even when you click quickly. Before, some clicks
-  moved the picture sideways without changing the zoom.
-- In a project's References, dragging a tile to the top or bottom of the
-  grid now scrolls it, faster nearer the edge. You can move a tile to any
-  place in Custom Order in one drag.
+- Zooming in the image viewer and Compare is smooth. With the scroll wheel,
+  the zoom buttons, Zoom to Fit or Actual Size, the picture no longer
+  flashes before it settles.
+- The scroll wheel also zooms over the space around a small picture.
 
-- Release notes for 2.1.1
-- Scroll the References grid while dragging a tile near its edge
-- Make each zoom step in the image viewer and Compare take effect</description>
-      <pubDate>Sat, 02 Jan 2027 13:52:27 +00:00</pubDate>
-      <sparkle:version>2.1.1</sparkle:version>
-      <sparkle:shortVersionString>2.1.1</sparkle:shortVersionString>
-      <enclosure url="https://github.com/jvanlint/BenchBook-Windows/releases/download/v2.1.1/BenchBook-2.1.1-win-arm64.zip" sparkle:version="2.1.1" sparkle:shortVersionString="2.1.1" length="102155572" sparkle:os="windows-arm64" type="application/zip" sparkle:criticalUpdate="false" sparkle:signature="fy319P/9yLpT9Qcxj2tcT1tRpb5rdfk6ikJmHgcdUI1YP67Cu6vfbqjzkwTlAwgV31K1BQ8AZ1x4sWUmNf+LBg==" />
+- Release notes for 2.1.2
+- Zoom smoothly in the image viewer and Compare</description>
+      <pubDate>Sat, 02 Jan 2027 14:26:40 +00:00</pubDate>
+      <sparkle:version>2.1.2</sparkle:version>
+      <sparkle:shortVersionString>2.1.2</sparkle:shortVersionString>
+      <enclosure url="https://github.com/jvanlint/BenchBook-Windows/releases/download/v2.1.2/BenchBook-2.1.2-win-arm64.zip" sparkle:version="2.1.2" sparkle:shortVersionString="2.1.2" length="102156065" sparkle:os="windows-arm64" type="application/zip" sparkle:criticalUpdate="false" sparkle:signature="c25ienGrvIIe0LVaQZhCuWzOwQ2NMbCRab54zP2WKg9lOZ2geSR5sTgREJrguXdsWY123Uh3maMOLAfMOccnDw==" />
     </item>
   </channel>
 </rss>
